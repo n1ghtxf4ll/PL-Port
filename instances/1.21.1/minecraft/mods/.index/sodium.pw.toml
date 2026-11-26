@@ -1,0 +1,18 @@
+filename = 'sodium-neoforge-0.8.14-beta.2+mc1.21.1.jar'
+name = 'Sodium'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = 'mc1.21.1-0.8.14-beta.2-neoforge'
+
+[download]
+hash = '68bf26a4ca25d935591addca6bbac804df1b9d2f022a1a1cba5093b303819b45615235b0acbf0100aabbaf7a74099da2f8266f5ab604b36ffc80be198604a04a'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/AANobbMI/versions/bTgVRS6I/sodium-neoforge-0.8.14-beta.2%2Bmc1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'AANobbMI'
+version = 'bTgVRS6I'

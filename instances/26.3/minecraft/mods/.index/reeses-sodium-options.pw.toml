@@ -1,0 +1,29 @@
+filename = 'reeses-sodium-options-fabric-2.2.7-beta.2+mc26.3.jar'
+name = "Reese's Sodium Options"
+side = 'client'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = 'mc26.3-2.2.7-beta.2+fabric'
+
+[download]
+hash = 'b64a56ce6411be4290ce3ddee7cb8a898f1ab4003ce78b329239d39d0e38ce118b006875b4af0f158d95d26d64692ff1fa9be0ad4e009ed167334efb8644b8a7'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Bh37bMuy/versions/TQxm7PK0/reeses-sodium-options-fabric-2.2.7-beta.2%2Bmc26.3.jar'
+
+[update.modrinth]
+mod-id = 'Bh37bMuy'
+version = 'TQxm7PK0'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'AANobbMI'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'YL57xq9U'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'PtjYWJkn'
+type = 'OPTIONAL'

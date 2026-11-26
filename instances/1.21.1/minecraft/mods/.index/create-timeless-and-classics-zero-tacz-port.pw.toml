@@ -1,0 +1,25 @@
+filename = 'tacz_c-1.0.2+neoforge.1.21.1.jar'
+name = 'Create: Timeless and Classics Zero [TaCZ] Unofficial Port'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'tacz_c-1.0.2+neoforge.1.21.1.jar'
+
+[download]
+hash = '3468c424e12c4357e1d9b46b2c1e7886fa10c08c'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8087867
+project-id = 1542760
+
+[[x-prismlauncher-dependencies]]
+addonId = '1353462'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '328085'
+type = 'REQUIRED'

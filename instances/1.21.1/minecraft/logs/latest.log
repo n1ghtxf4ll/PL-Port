@@ -1,0 +1,523 @@
+[26Nov2026 21:49:18.175] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--username, asdf, --version, 1.21.1, --gameDir, Z:/home/Frederik/Downloads/PL_Port/instances/1.21.1/minecraft, --assetsDir, Z:/home/Frederik/Downloads/PL_Port/assets, --assetIndex, 17, --uuid, 5fa713baaba63ec4a8c305d7d49948b5, --accessToken, ❄❄❄❄❄❄❄❄, --userType, , --versionType, release, --fml.neoForgeVersion, 21.1.267, --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430, --launchTarget, forgeclient, --demo, --width, 854, --height, 480]
+[26Nov2026 21:49:18.178] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: JVM identified as Microsoft OpenJDK 64-Bit Server VM 21.0.7+6-LTS
+[26Nov2026 21:49:18.180] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.7 by Microsoft; OS Windows 10 arch amd64 version 10.0
+[26Nov2026 21:49:18.375] [main/INFO] [Sodium-GraphicsAdapterProbe/]: Searching for graphics cards...
+[26Nov2026 21:49:18.437] [main/ERROR] [Sodium-GraphicsAdapterProbe/]: Failed to find graphics adapters!
+java.lang.RuntimeException: D3DKMTQueryAdapterInfo returned non-zero result (error=c0000002)
+	at LAYER SERVICE/sodium_service@0.8.14-beta.2+mc1.21.1/net.caffeinemc.mods.sodium.client.platform.windows.api.d3dkmt.D3DKMT.apiCheckError(D3DKMT.java:181) ~[?:?]
+	at LAYER SERVICE/sodium_service@0.8.14-beta.2+mc1.21.1/net.caffeinemc.mods.sodium.client.platform.windows.api.d3dkmt.D3DKMT.d3dkmtQueryAdapterInfo(D3DKMT.java:168) ~[?:?]
+	at LAYER SERVICE/sodium_service@0.8.14-beta.2+mc1.21.1/net.caffeinemc.mods.sodium.client.platform.windows.api.d3dkmt.D3DKMT.queryAdapterType(D3DKMT.java:154) ~[?:?]
+	at LAYER SERVICE/sodium_service@0.8.14-beta.2+mc1.21.1/net.caffeinemc.mods.sodium.client.platform.windows.api.d3dkmt.D3DKMT.getAdapterInfo(D3DKMT.java:75) ~[?:?]
+	at LAYER SERVICE/sodium_service@0.8.14-beta.2+mc1.21.1/net.caffeinemc.mods.sodium.client.platform.windows.api.d3dkmt.D3DKMT.queryAdapters(D3DKMT.java:56) ~[?:?]
+	at LAYER SERVICE/sodium_service@0.8.14-beta.2+mc1.21.1/net.caffeinemc.mods.sodium.client.platform.windows.api.d3dkmt.D3DKMT.findGraphicsAdapters(D3DKMT.java:42) ~[?:?]
+	at LAYER SERVICE/sodium_service@0.8.14-beta.2+mc1.21.1/net.caffeinemc.mods.sodium.client.compatibility.environment.probe.GraphicsAdapterProbe.findAdapters$Windows(GraphicsAdapterProbe.java:62) ~[?:?]
+	at LAYER SERVICE/sodium_service@0.8.14-beta.2+mc1.21.1/net.caffeinemc.mods.sodium.client.compatibility.environment.probe.GraphicsAdapterProbe.findAdapters(GraphicsAdapterProbe.java:35) ~[?:?]
+	at LAYER SERVICE/sodium_service@0.8.14-beta.2+mc1.21.1/net.caffeinemc.mods.sodium.service.SodiumWorkarounds.bootstrap(SodiumWorkarounds.java:30) ~[?:?]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.ImmediateWindowHandler.lambda$load$2(ImmediateWindowHandler.java:47) ~[loader-4.0.45.jar%23153!/:4.0]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184) ~[?:?]
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197) ~[?:?]
+	at java.base/java.util.ServiceLoader$ProviderSpliterator.tryAdvance(ServiceLoader.java:1499) ~[?:?]
+	at java.base/java.util.Spliterator.forEachRemaining(Spliterator.java:332) ~[?:?]
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509) ~[?:?]
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499) ~[?:?]
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151) ~[?:?]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174) ~[?:?]
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234) ~[?:?]
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596) ~[?:?]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.ImmediateWindowHandler.load(ImmediateWindowHandler.java:45) ~[loader-4.0.45.jar%23153!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.ModDirTransformerDiscoverer.earlyInitialization(ModDirTransformerDiscoverer.java:42) ~[loader-4.0.45.jar%23153!/:4.0]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.TransformationServicesHandler.lambda$discoverServices$17(TransformationServicesHandler.java:125) ~[modlauncher-11.0.5.jar%23158!/:?]
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75) [?:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.TransformationServicesHandler.discoverServices(TransformationServicesHandler.java:125) [modlauncher-11.0.5.jar%23158!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.Launcher.run(Launcher.java:83) [modlauncher-11.0.5.jar%23158!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.Launcher.main(Launcher.java:74) [modlauncher-11.0.5.jar%23158!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) [modlauncher-11.0.5.jar%23158!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) [modlauncher-11.0.5.jar%23158!/:?]
+	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.run(BootstrapLauncher.java:210) [bootstraplauncher-2.0.2.jar:?]
+	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:69) [bootstraplauncher-2.0.2.jar:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at io.github.zekerzhayard.forgewrapper.installer.Main.main(Main.java:67) [ForgeWrapper-prism-2026-08-01.jar:prism-2026-08-01]
+	at org.prismlauncher.launcher.impl.StandardLauncher.launch(StandardLauncher.java:115) [NewLaunch.jar:?]
+	at org.prismlauncher.EntryPoint.listen(EntryPoint.java:129) [NewLaunch.jar:?]
+	at org.prismlauncher.EntryPoint.main(EntryPoint.java:70) [NewLaunch.jar:?]
+[26Nov2026 21:49:18.447] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler/]: Loading ImmediateWindowProvider fmlearlywindow
+[26Nov2026 21:49:18.480] [main/INFO] [EARLYDISPLAY/]: Trying GL version 4.6
+[26Nov2026 21:49:18.529] [main/INFO] [EARLYDISPLAY/]: Requested GL version 4.6 got version 4.6
+[26Nov2026 21:49:18.597] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/Z:/home/Frederik/Downloads/PL_Port/libraries/net/fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/sponge-mixin-0.16.4+mixin.0.8.7.jar%23167!/ Service=ModLauncher Env=CLIENT
+[26Nov2026 21:49:18.736] [pool-2-thread-1/INFO] [EARLYDISPLAY/]: GL info: AMD Radeon RX 7600 XT GL version 4.6 (Core Profile) Mesa 26.3.1-arch1.3, ATI Technologies Inc.
+[26Nov2026 21:49:18.788] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "client-1.21.1-20240808.144430-srg.jar" [locator: production client provider +net.neoforged:neoforge:21.1.267:client]
+[26Nov2026 21:49:18.805] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "neoforge-21.1.267-universal.jar" [locator: PathBasedLocator[name=neoforge, paths=[Z:\home\Frederik\Downloads\PL_Port\libraries\net\neoforged\neoforge\21.1.267\neoforge-21.1.267-universal.jar]], reader: mod manifest]
+[26Nov2026 21:49:18.827] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "net.caffeinemc.sodium-neoforge-0.8.14-beta.2+mc1.21.1-mod.jar" [locator: net.caffeinemc.mods.sodium.service.SodiumServiceModLocator@65bb9029, reader: mod manifest]
+[26Nov2026 21:49:18.837] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-rendering-data-attachment-v1-0.3.48+73761d2e19.jar" [locator: net.caffeinemc.mods.sodium.service.SodiumServiceModLocator@65bb9029, reader: mod manifest]
+[26Nov2026 21:49:18.840] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-renderer-api-v1-3.4.1+9125b6dc19.jar" [locator: net.caffeinemc.mods.sodium.service.SodiumServiceModLocator@65bb9029, reader: mod manifest]
+[26Nov2026 21:49:18.842] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-block-view-api-v2-1.0.10+9afaaf8c19.jar" [locator: net.caffeinemc.mods.sodium.service.SodiumServiceModLocator@65bb9029, reader: mod manifest]
+[26Nov2026 21:49:18.844] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-api-base-0.4.42+d1308ded19.jar" [locator: net.caffeinemc.mods.sodium.service.SodiumServiceModLocator@65bb9029, reader: mod manifest]
+[26Nov2026 21:49:18.851] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "AdvancedAE-1.6.12-1.21.1.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.853] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "ae2jeiintegration-1.2.1.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.856] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "ae2wtlib-19.5.1.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.859] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "aerowarptics-1.3.0.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.862] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "appleskin-neoforge-mc1.21-3.0.9.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.865] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "Applied-Mekanistics-1.6.3.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.870] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "appliedenergistics2-19.2.20.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.874] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "appliedpneumatics-1.21.1-neoforge-1.0.9.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.877] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "Controlling-neoforge-1.21.1-19.0.5.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.883] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "create-1.21.1-6.0.10.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.885] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "create-aeronautics-bundled-1.21.1-1.3.3.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.888] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "createappliedkinetics-1.5.6-1.21.1.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.890] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "curios-neoforge-9.6.1-1.21.1.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.892] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "entityculling-neoforge-1.12.2-mc1.21.1.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.895] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "ExtendedAE-1.21-2.2.43-neoforge.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.900] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "ferritecore-7.0.3-neoforge.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.907] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "geckolib-neoforge-1.21.1-4.9.4.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.910] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "Glodium-1.21-2.2-neoforge.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.913] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "guideme-21.1.22.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.915] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "Jade-1.21.1-NeoForge-15.10.6.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.918] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "jei-1.21.1-neoforge-19.76.1.482.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.920] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "jei_biome-1.21.1-neoforge-1.11fix.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.922] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "jei_structures-1.21.1-3.1fix.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.924] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "JustEnoughMekanismMultiblocks-1.21.1-7.23.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.926] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "lithium-neoforge-0.15.4+mc1.21.1.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.929] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "loconautics-0.1.3BETA.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.932] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "mcjtylib-1.21-9.0.23.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.934] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "mekagenjei-1.2.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.936] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "mekajadeupgrade-1.5-21.1.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.941] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "Mekanism-1.21.1-10.7.19.85.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.943] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "mekanism_lasers-1.1.10.3-c.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.944] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "mekanismcurios-1.21.1-1.2.1.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.947] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "MekanismEnchantableMekasuit-1.21.1-1.0.3.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.948] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "MekanismGenerators-1.21.1-10.7.19.85.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.950] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "MekanismTools-1.21.1-10.7.19.85.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.952] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "MekanismWeapons-1.21.1-4.3.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.955] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found gamelibrary file "mezz_config-1.21.1-neoforge-0.7.1-standalone.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.957] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "modernfix-neoforge-5.27.27+mc1.21.1.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.959] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "MouseTweaks-neoforge-mc1.21-2.26.1.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.962] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "pneumaticcraft-repressurized-8.2.24-mc1.21.1.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.964] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "quantified api-omni-2.2.4.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.973] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "railways-0.3.0-beta.2+neoforge-mc1.21.1.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.976] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "reeses-sodium-options-neoforge-2.2.7-beta.1+mc1.21.1.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.978] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "rftoolsbase-1.21-6.0.12.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.980] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "rftoolsbuilder-1.21-7.0.10.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.982] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "rftoolscontrol-1.21-8.0.3.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.984] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "rftoolspower-1.21-7.0.9.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.986] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "rftoolsstorage-1.21-6.0.6.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.988] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "rftoolsutility-1.21-7.0.15.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.990] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "sable-neoforge-1.21.1-2.0.6.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.992] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "Searchables-neoforge-1.21.1-1.0.2.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.994] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "shulkerboxtooltip-neoforge-5.1.9+1.21.1.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.996] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "smithingtemplateviewer-1.0.4.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:18.998] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "sodium-extra-neoforge-0.9.6-beta.1+mc1.21.1.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:19.001] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "tacz-neoforge-1.21.1-1.1.8-hotfix-r7.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:19.005] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "tacz-neoforge-1.21.1-1.2.0-hotfix.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:19.007] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "tacz_c-1.0.2+neoforge.1.21.1.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:19.009] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "xaerominimap-neoforge-1.21.1-26.6.0.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:19.011] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "xaeroworldmap-neoforge-1.21.1-1.47.0.jar" [locator: {mods folder locator at Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\mods}, reader: mod manifest]
+[26Nov2026 21:49:19.520] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 25 dependencies adding them to mods collection
+[26Nov2026 21:49:19.520] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found gamelibrary file "mixinextras-neoforge-0.5.5.jar" [parent: neoforge-21.1.267-universal.jar, locator: jarinjar, reader: mod manifest]
+[26Nov2026 21:49:19.520] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "luaj-core-3.0.8-figura.jar" [parent: tacz-neoforge-1.21.1-1.2.0-hotfix.jar, locator: jarinjar]
+[26Nov2026 21:49:19.520] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "veil-neoforge-1.21.1-4.3.2.jar" [parent: sable-neoforge-1.21.1-2.0.6.jar, locator: jarinjar, reader: mod manifest]
+[26Nov2026 21:49:19.520] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "dev.simulated_team.simulated.simulated-neoforge-1.21.1-1.3.3.jar" [parent: create-aeronautics-bundled-1.21.1-1.3.3.jar, locator: jarinjar, reader: mod manifest]
+[26Nov2026 21:49:19.520] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "ae2addonlib-1.0.3-1.21.1.jar" [parent: AdvancedAE-1.6.12-1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[26Nov2026 21:49:19.521] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found gamelibrary file "dev.ryanhcode.sable.sable-sable_rapier-1.21.1-2.0.6.jar" [parent: sable-neoforge-1.21.1-2.0.6.jar, locator: jarinjar, reader: mod manifest]
+[26Nov2026 21:49:19.521] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "glsl-processor-0.2.3.jar" [parent: veil-neoforge-1.21.1-4.3.2.jar, locator: jarinjar]
+[26Nov2026 21:49:19.521] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "ponder-neoforge-1.0.82+mc1.21.1.jar" [parent: create-1.21.1-6.0.10.jar, locator: jarinjar, reader: mod manifest]
+[26Nov2026 21:49:19.521] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "de.mari_023.ae2wtlib_api-19.5.1.jar" [parent: ae2wtlib-19.5.1.jar, locator: jarinjar, reader: mod manifest]
+[26Nov2026 21:49:19.521] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "net.neoforged.neoforge-coremods-21.1.267.jar" [parent: neoforge-21.1.267-universal.jar, locator: jarinjar, reader: mod manifest]
+[26Nov2026 21:49:19.521] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "TRansition-1.0.28-1.21.1-neoforge-SNAPSHOT.jar" [parent: entityculling-neoforge-1.12.2-mc1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[26Nov2026 21:49:19.521] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "mae-1.1.4.jar" [parent: simplebedrockmodel-2.6.3-neoforge-mc1.21.1.jar, locator: jarinjar]
+[26Nov2026 21:49:19.521] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "bcel-6.6.1.jar" [parent: tacz-neoforge-1.21.1-1.2.0-hotfix.jar, locator: jarinjar]
+[26Nov2026 21:49:19.522] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "molang-compiler-3.1.1.19.jar" [parent: veil-neoforge-1.21.1-4.3.2.jar, locator: jarinjar]
+[26Nov2026 21:49:19.522] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "dev.eriksonn.aeronautics.aeronautics-neoforge-1.21.1-1.3.3.jar" [parent: create-aeronautics-bundled-1.21.1-1.3.3.jar, locator: jarinjar, reader: mod manifest]
+[26Nov2026 21:49:19.522] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "luaj-jse-3.0.8-figura.jar" [parent: tacz-neoforge-1.21.1-1.2.0-hotfix.jar, locator: jarinjar]
+[26Nov2026 21:49:19.522] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "xaerolib-neoforge-1.21.1-1.7.3.jar" [parent: xaerominimap-neoforge-1.21.1-26.6.0.jar, locator: jarinjar, reader: mod manifest]
+[26Nov2026 21:49:19.522] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found gamelibrary file "Registrate-MC1.21-1.3.0+67.jar" [parent: create-1.21.1-6.0.10.jar, locator: jarinjar, reader: mod manifest]
+[26Nov2026 21:49:19.522] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "TRender-1.0.17-1.21.1-neoforge-SNAPSHOT.jar" [parent: entityculling-neoforge-1.12.2-mc1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[26Nov2026 21:49:19.522] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "flywheel-neoforge-1.21.1-1.0.6.jar" [parent: create-1.21.1-6.0.10.jar, locator: jarinjar, reader: mod manifest]
+[26Nov2026 21:49:19.522] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "sable-companion-common-1.21.1-1.6.0.jar" [parent: sable-neoforge-1.21.1-2.0.6.jar, locator: jarinjar, reader: mod manifest]
+[26Nov2026 21:49:19.522] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "simplebedrockmodel-2.6.3-neoforge-mc1.21.1.jar" [parent: tacz-neoforge-1.21.1-1.2.0-hotfix.jar, locator: jarinjar, reader: mod manifest]
+[26Nov2026 21:49:19.522] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "dev.ryanhcode.offroad.offroad-neoforge-1.21.1-1.3.3.jar" [parent: create-aeronautics-bundled-1.21.1-1.3.3.jar, locator: jarinjar, reader: mod manifest]
+[26Nov2026 21:49:19.522] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "commons-math3-3.6.1.jar" [parent: tacz-neoforge-1.21.1-1.2.0-hotfix.jar, locator: jarinjar]
+[26Nov2026 21:49:19.522] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "mezz_config-1.21.1-neoforge-0.7.1.jar" [parent: mezz_config-1.21.1-neoforge-0.7.1-standalone.jar, locator: jarinjar, reader: mod manifest]
+[26Nov2026 21:49:19.524] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Advanced AE 1.6.12-1.21.1 (advanced_ae)
+		AE2 JEI Integration 1.2.1 (ae2jeiintegration)
+		AE2AddonLib 1.0.3-1.21.1 (ae2addonlib)
+		AE2WTLib 19.5.1 (ae2wtlib)
+		AE2WTLib API 19.5.1 (ae2wtlib_api)
+		AeroWarptics 1.3.0 (aerowarptics)
+		AppleSkin 3.0.9+mc1.21 (appleskin)
+		Applied Energistics 2 19.2.20 (ae2)
+		Applied Mekanistics 1.6.3 (appmek)
+		Applied Pneumatics 1.0.9 (appliedpneumatics)
+		Controlling 19.0.5 (controlling)
+		Create 6.0.10 (create)
+		Create Aeronautics 1.3.3 (aeronautics)
+		Create Aeronautics 1.3.3 (aeronautics_bundled)
+		Create Offroad 1.3.3 (offroad)
+		Create Simulated 1.3.3 (simulated)
+		Create: Applied Kinetics 1.5.6-1.21.1 (createappliedkinetics)
+		Create: Loconautics 0.1.3BETA (loconautics)
+		Create: Steam 'n' Rails 1.21.1 0.3.0-beta.2+neoforge-mc1.21.1 (railways)
+		Curios API 9.6.1+1.21.1 (curios)
+		EntityCulling 1.12.2 (entityculling)
+		ExtendedAE 1.21-2.2.43-neoforge (extendedae)
+		Ferrite Core 7.0.3 (ferritecore)
+		Flywheel 1.0.6 (flywheel)
+		Forgified Fabric API Base 0.4.42+d1308ded19 (fabric_api_base)
+		Forgified Fabric BlockView API (v2) 1.0.10+9afaaf8c19 (fabric_block_view_api_v2)
+		Forgified Fabric Renderer API (v1) 3.4.1+9125b6dc19 (fabric_renderer_api_v1)
+		Forgified Fabric Rendering Data Attachment (v1) 0.3.48+73761d2e19 (fabric_rendering_data_attachment_v1)
+		GeckoLib 4 4.9.4 (geckolib)
+		Glodium 1.21-2.2-neoforge (glodium)
+		GuideME 21.1.22 (guideme)
+		Jade 15.10.6+neoforge (jade)
+		JEI Biome 1.21.1-neoforge-1.11fix (jei_biome)
+		JEI Structures 3.1fix (jei_structures)
+		Just Enough Items 19.76.1.482 (jei)
+		Just Enough Mekanism Multiblocks 7.23 (jei_mekanism_multiblocks)
+		Lithium 0.15.4+mc1.21.1 (lithium)
+		McJtyLib 1.21-9.0.23 (mcjtylib)
+		MekaGenJei 1.2 (mekagenjei)
+		MekaJadeUpgrades 1.5-21.1 (mekajadeupgrade)
+		Mekanism 10.7.19 (mekanism)
+		Mekanism Curios 1.2.1 (mekanismcurios)
+		Mekanism Lasers 1.1.10.3-c (mekanism_lasers)
+		Mekanism: Enchantable MekaSuit 1.0.3 (enchantablemekasuit)
+		Mekanism: Generators 10.7.19 (mekanismgenerators)
+		Mekanism: Tools 10.7.19 (mekanismtools)
+		Mekanism: Weapons 4.3 (mekaweapons)
+		MezzConfig 0.7.1 (mezz_config)
+		Minecraft 1.21.1 (minecraft)
+		ModernFix 5.27.27+mc1.21.1 (modernfix)
+		Mouse Tweaks 2.26.1 (mousetweaks)
+		NeoForge 21.1.267 (neoforge)
+		PneumaticCraft: Repressurized 8.2.24 (pneumaticcraft)
+		Ponder 1.0.82+mc1.21.1 (ponder)
+		Quantified API 2.2.4 (quantified)
+		Reese's Sodium Options 2.2.7-beta.1+mc1.21.1 (reeses_sodium_options)
+		RFToolsBase 1.21-6.0.12 (rftoolsbase)
+		RFToolsBuilder 1.21-7.0.10 (rftoolsbuilder)
+		RFToolsControl 1.21-8.0.3 (rftoolscontrol)
+		RFToolsPower 1.21-7.0.9 (rftoolspower)
+		RFToolsStorage 1.21-6.0.6 (rftoolsstorage)
+		RFToolsUtility 1.21-7.0.15 (rftoolsutility)
+		Sable 2.0.6 (sable)
+		Sable Companion 1.6.0 (sablecompanion)
+		Searchables 1.0.2 (searchables)
+		ShulkerBoxTooltip 5.1.9+1.21.1 (shulkerboxtooltip)
+		SimpleBedrockModel 2.6.3-neoforge-mc1.21.1 (simplebedrockmodel)
+		SmithingTemplateViewer 1.0.4 (smithingtemplateviewer)
+		Sodium 0.8.14-beta.2+mc1.21.1 (sodium)
+		Sodium Extra 0.9.6-beta.1+mc1.21.1 (sodium_extra)
+		Timeless & Classics Guns: Zero 1.2.0-hotfix (tacz)
+		Timeless and Classics Zero: Creatified 1.0.2+neoforge.1.21.1 (tacz_c)
+		TRansition 1.0.28 (transition)
+		TRender 1.0.17 (trender)
+		Veil 4.3.2 (veil)
+		Xaero's Minimap 26.6.0 (xaerominimap)
+		Xaero's World Map 1.47.0 (xaeroworldmap)
+		XaeroLib 1.7.3 (xaerolib)
+[26Nov2026 21:49:19.743] [main/INFO] [net.neoforged.fml.loading.FMLServiceProvider/CORE]: Loading coremod script-engine for [xaeroworldmap, xaerominimap]
+[26Nov2026 21:49:21.033] [main/INFO] [mixin/]: Compatibility level set to JAVA_21
+[26Nov2026 21:49:21.075] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeclient' with arguments [--version, 1.21.1, --gameDir, Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft, --assetsDir, Z:\home\Frederik\Downloads\PL_Port\assets, --uuid, 5fa713baaba63ec4a8c305d7d49948b5, --username, asdf, --assetIndex, 17, --accessToken, ❄❄❄❄❄❄❄❄, --userType, , --versionType, release, --demo, --width, 854, --height, 480]
+[26Nov2026 21:49:21.102] [main/INFO] [Sodium Extra Config/]: Loaded configuration file for Sodium Extra: 36 options available, 0 override(s) found
+[26Nov2026 21:49:21.103] [main/WARN] [mixin/]: Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message
+[26Nov2026 21:49:21.116] [main/INFO] [LithiumConfig/]: Option 'mixin.experimental.entity.block_caching.suffocation' requires 'mixin.util.block_tracking=true' but found 'false'. Setting 'mixin.experimental.entity.block_caching.suffocation=false'.
+[26Nov2026 21:49:21.116] [main/INFO] [LithiumConfig/]: Option 'mixin.experimental.entity.block_caching.block_support' requires 'mixin.util.block_tracking=true' but found 'false'. Setting 'mixin.experimental.entity.block_caching.block_support=false'.
+[26Nov2026 21:49:21.117] [main/INFO] [LithiumConfig/]: Option 'mixin.experimental.entity.block_caching.block_touching' requires 'mixin.util.block_tracking=true' but found 'false'. Setting 'mixin.experimental.entity.block_caching.block_touching=false'.
+[26Nov2026 21:49:21.117] [main/INFO] [LithiumConfig/]: Option 'mixin.experimental.entity.block_caching' requires 'mixin.util.block_tracking=true' but found 'false'. Setting 'mixin.experimental.entity.block_caching=false'.
+[26Nov2026 21:49:21.117] [main/INFO] [Lithium/]: Loaded configuration file for Lithium: 148 options available, 4 override(s) found
+[26Nov2026 21:49:21.122] [main/WARN] [mixin/]: Reference map 'aeronautics.refmap.json' for aeronautics.mixins.json could not be read. If this is a development environment you can ignore this message
+[26Nov2026 21:49:21.123] [main/WARN] [mixin/]: Reference map 'xaerolib.refmap.json' for xaerolib.mixins.json could not be read. If this is a development environment you can ignore this message
+[26Nov2026 21:49:21.125] [main/WARN] [mixin/]: Reference map 'tacz.refmap.json' for tacz.compat.acceleratedrendering.mixins.json could not be read. If this is a development environment you can ignore this message
+[26Nov2026 21:49:21.126] [main/WARN] [mixin/]: Reference map 'xaeroworldmap.refmap.json' for xaeroworldmap.mixins.json could not be read. If this is a development environment you can ignore this message
+[26Nov2026 21:49:21.127] [main/WARN] [mixin/]: Reference map 'controlling.refmap.json' for controlling.mixins.json could not be read. If this is a development environment you can ignore this message
+[26Nov2026 21:49:21.127] [main/WARN] [mixin/]: Reference map 'controlling.refmap.json' for controlling.neoforge.mixins.json could not be read. If this is a development environment you can ignore this message
+[26Nov2026 21:49:21.179] [main/INFO] [ModernFix/]: Loaded configuration file for ModernFix 5.27.27+mc1.21.1: 89 options available, 0 override(s) found
+[26Nov2026 21:49:21.180] [main/INFO] [ModernFix/]: Applying Nashorn fix
+[26Nov2026 21:49:21.180] [main/INFO] [ModernFix/]: Configuring Minecraft's max.bg.threads option with 9 threads
+[26Nov2026 21:49:21.189] [main/WARN] [mixin/]: Reference map 'mixins.pneumaticcraft.refmap.json' for mixins.pneumaticcraft.json could not be read. If this is a development environment you can ignore this message
+[26Nov2026 21:49:21.190] [main/WARN] [mixin/]: Reference map 'simulated.refmap.json' for simulated.mixins.json could not be read. If this is a development environment you can ignore this message
+[26Nov2026 21:49:21.196] [main/INFO] [Sodium/]: Loaded configuration file for Sodium: 45 options available, 0 override(s) found
+[26Nov2026 21:49:21.197] [main/WARN] [mixin/]: Reference map 'offroad.refmap.json' for offroad.mixins.json could not be read. If this is a development environment you can ignore this message
+[26Nov2026 21:49:21.198] [main/WARN] [mixin/]: Reference map 'curios.refmap.json' for curios.neoforge.mixins.json could not be read. If this is a development environment you can ignore this message
+[26Nov2026 21:49:21.198] [main/WARN] [mixin/]: Reference map 'curios.refmap.json' for curios.mixins.json could not be read. If this is a development environment you can ignore this message
+[26Nov2026 21:49:21.205] [main/WARN] [mixin/]: Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message
+[26Nov2026 21:49:21.208] [main/INFO] [dev.ryanhcode.sable.mixin.AbstractSableMixinPlugin/]: Using Sodium renderer mixins
+[26Nov2026 21:49:21.208] [main/INFO] [dev.ryanhcode.sable.mixin.AbstractSableMixinPlugin/]: Using Sodium renderer mixins
+[26Nov2026 21:49:21.209] [main/WARN] [mixin/]: Reference map 'simplebedrockmodel.refmap.json' for simplebedrockmodel.mixins.json could not be read. If this is a development environment you can ignore this message
+[26Nov2026 21:49:21.209] [main/WARN] [mixin/]: Reference map 'xaerominimap.refmap.json' for xaerohud.mixins.json could not be read. If this is a development environment you can ignore this message
+[26Nov2026 21:49:21.209] [main/WARN] [mixin/]: Reference map 'xaerominimap.refmap.json' for xaerominimap.mixins.json could not be read. If this is a development environment you can ignore this message
+[26Nov2026 21:49:21.210] [main/WARN] [mixin/]: Reference map 'searchables.refmap.json' for searchables.mixins.json could not be read. If this is a development environment you can ignore this message
+[26Nov2026 21:49:21.210] [main/WARN] [mixin/]: Reference map 'searchables.refmap.json' for searchables.neoforge.mixins.json could not be read. If this is a development environment you can ignore this message
+[26Nov2026 21:49:21.210] [main/WARN] [mixin/]: Reference map 'smithingtemplateviewer.refmap.json' for smithingtemplateviewer.mixins.json could not be read. If this is a development environment you can ignore this message
+[26Nov2026 21:49:21.211] [main/WARN] [mixin/]: Reference map 'entityculling.refmap.mixins.json' for entityculling.mixins.json could not be read. If this is a development environment you can ignore this message
+[26Nov2026 21:49:21.211] [main/WARN] [mixin/]: Reference map 'mixins.aae.refmap.json' for mixins.aae.json could not be read. If this is a development environment you can ignore this message
+[26Nov2026 21:49:21.224] [main/WARN] [mixin/]: Reference map '${refmap_target}refmap.json' for ferritecore.predicates.mixin.json could not be read. If this is a development environment you can ignore this message
+[26Nov2026 21:49:21.224] [main/WARN] [mixin/]: Reference map '${refmap_target}refmap.json' for ferritecore.fastmap.mixin.json could not be read. If this is a development environment you can ignore this message
+[26Nov2026 21:49:21.225] [main/WARN] [mixin/]: Reference map '${refmap_target}refmap.json' for ferritecore.mrl.mixin.json could not be read. If this is a development environment you can ignore this message
+[26Nov2026 21:49:21.225] [main/WARN] [mixin/]: Reference map '${refmap_target}refmap.json' for ferritecore.dedupmultipart.mixin.json could not be read. If this is a development environment you can ignore this message
+[26Nov2026 21:49:21.225] [main/WARN] [mixin/]: Reference map '${refmap_target}refmap.json' for ferritecore.blockstatecache.mixin.json could not be read. If this is a development environment you can ignore this message
+[26Nov2026 21:49:21.226] [main/WARN] [mixin/]: Reference map '${refmap_target}refmap.json' for ferritecore.dedupbakedquad.mixin.json could not be read. If this is a development environment you can ignore this message
+[26Nov2026 21:49:21.226] [main/WARN] [mixin/]: Reference map '${refmap_target}refmap.json' for ferritecore.threaddetec.mixin.json could not be read. If this is a development environment you can ignore this message
+[26Nov2026 21:49:21.227] [main/WARN] [mixin/]: Reference map '${refmap_target}refmap.json' for ferritecore.modelsides.mixin.json could not be read. If this is a development environment you can ignore this message
+[26Nov2026 21:49:21.227] [main/WARN] [mixin/]: Reference map '${refmap_target}refmap.json' for ferritecore.datacomponents.mixin.json could not be read. If this is a development environment you can ignore this message
+[26Nov2026 21:49:21.227] [main/WARN] [mixin/]: Reference map '${refmap_target}refmap.json' for ferritecore.accessors.mixin.json could not be read. If this is a development environment you can ignore this message
+[26Nov2026 21:49:21.228] [main/WARN] [mixin/]: Reference map 'jei_structures.refmap.json' for jei_structures.mixins.json could not be read. If this is a development environment you can ignore this message
+[26Nov2026 21:49:21.387] [main/INFO] [Lithium/]: Force-disabling mixin 'entity.collisions.unpushable_cramming.EntityMixin' as rule 'mixin.entity.collisions.unpushable_cramming' (added by mods [sable]) disables it and children
+[26Nov2026 21:49:21.387] [main/INFO] [Lithium/]: Force-disabling mixin 'entity.collisions.unpushable_cramming.EntitySectionMixin' as rule 'mixin.entity.collisions.unpushable_cramming' (added by mods [sable]) disables it and children
+[26Nov2026 21:49:21.387] [main/INFO] [Lithium/]: Force-disabling mixin 'entity.collisions.unpushable_cramming.EntitySelectorMixin' as rule 'mixin.entity.collisions.unpushable_cramming' (added by mods [sable]) disables it and children
+[26Nov2026 21:49:21.388] [main/INFO] [Lithium/]: Force-disabling mixin 'entity.collisions.unpushable_cramming.LivingEntityMixin' as rule 'mixin.entity.collisions.unpushable_cramming' (added by mods [sable]) disables it and children
+[26Nov2026 21:49:21.401] [main/INFO] [Lithium/]: Force-disabling mixin 'world.chunk_access.ChunkHolderMixin' as rule 'mixin.world.chunk_access' (added by mods [sable]) disables it and children
+[26Nov2026 21:49:21.401] [main/INFO] [Lithium/]: Force-disabling mixin 'world.chunk_access.GenerationChunkHolderAccessor' as rule 'mixin.world.chunk_access' (added by mods [sable]) disables it and children
+[26Nov2026 21:49:21.402] [main/INFO] [Lithium/]: Force-disabling mixin 'world.chunk_access.LevelMixin' as rule 'mixin.world.chunk_access' (added by mods [sable]) disables it and children
+[26Nov2026 21:49:21.402] [main/INFO] [Lithium/]: Force-disabling mixin 'world.chunk_access.ServerChunkCacheMixin' as rule 'mixin.world.chunk_access' (added by mods [sable]) disables it and children
+[26Nov2026 21:49:21.402] [main/INFO] [Lithium/]: Force-disabling mixin 'world.chunk_ticking.spread_ice.BiomeMixin' as rule 'mixin.world.chunk_ticking' (added by mods [sable]) disables it and children
+[26Nov2026 21:49:21.404] [main/INFO] [Lithium/]: Force-disabling mixin 'world.tick_scheduler.LevelChunkTicksMixin' as rule 'mixin.world.tick_scheduler' (added by mods [sable]) disables it and children
+[26Nov2026 21:49:21.647] [main/WARN] [mixin/]: Error loading class: net/irisshaders/iris/pipeline/PipelineManager (java.lang.ClassNotFoundException: net.irisshaders.iris.pipeline.PipelineManager)
+[26Nov2026 21:49:21.647] [main/WARN] [mixin/]: @Mixin target net.irisshaders.iris.pipeline.PipelineManager was not found veil.neoforge.mixins.json:client.perspective.iris.PipelineManagerMixin from mod veil
+[26Nov2026 21:49:21.781] [main/WARN] [mixin/]: Error loading class: net/minecraft/client/gui/screens/controls/KeyBindsList$KeyEntry (java.lang.ClassNotFoundException: net.minecraft.client.gui.screens.controls.KeyBindsList$KeyEntry)
+[26Nov2026 21:49:21.781] [main/WARN] [mixin/]: @Mixin target net.minecraft.client.gui.screens.controls.KeyBindsList$KeyEntry was not found railways-common.mixins.json:client.MixinKeyBindsListKeyEntry from mod railways
+[26Nov2026 21:49:21.820] [main/WARN] [mixin/]: Error loading class: com/simibubi/create/foundation/ponder/PonderWorld (java.lang.ClassNotFoundException: com.simibubi.create.foundation.ponder.PonderWorld)
+[26Nov2026 21:49:21.826] [main/WARN] [mixin/]: Error loading class: com/buuz135/functionalstorage/world/EnderSavedData (java.lang.ClassNotFoundException: com.buuz135.functionalstorage.world.EnderSavedData)
+[26Nov2026 21:49:21.826] [main/WARN] [mixin/]: @Mixin target com.buuz135.functionalstorage.world.EnderSavedData was not found mixins.extendedae.json:MixinEnderSavedData from mod extendedae
+[26Nov2026 21:49:22.030] [main/WARN] [mixin/]: Error loading class: de/mrjulsen/crn/block/blockentity/AdvancedDisplayBlockEntity (java.lang.ClassNotFoundException: de.mrjulsen.crn.block.blockentity.AdvancedDisplayBlockEntity)
+[26Nov2026 21:49:22.034] [main/WARN] [mixin/]: Error loading class: rbasamoyai/createbigcannons/munitions/AbstractCannonProjectile (java.lang.ClassNotFoundException: rbasamoyai.createbigcannons.munitions.AbstractCannonProjectile)
+[26Nov2026 21:49:22.034] [main/WARN] [mixin/]: @Mixin target rbasamoyai.createbigcannons.munitions.AbstractCannonProjectile was not found loconautics.cbc.mixins.json:AbstractCannonProjectileDerailMixin from mod loconautics
+[26Nov2026 21:49:22.046] [main/WARN] [mixin/]: Error loading class: dev/emi/emi/jemi/JemiPlugin (java.lang.ClassNotFoundException: dev.emi.emi.jemi.JemiPlugin)
+[26Nov2026 21:49:22.046] [main/WARN] [mixin/]: @Mixin target dev.emi.emi.jemi.JemiPlugin was not found jei_mekanism_multiblocks.mixin.client.json:emi.JemiPluginMixin from mod jei_mekanism_multiblocks
+[26Nov2026 21:49:22.149] [main/WARN] [mixin/]: Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org.jetbrains.annotations.ApiStatus$ScheduledForRemoval)
+[26Nov2026 21:49:22.180] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[26Nov2026 21:49:23.578] [Datafixer Bootstrap/INFO] [com.mojang.datafixers.DataFixerBuilder/]: 229 Datafixer optimizations took 212 milliseconds
+[26Nov2026 21:49:23.629] [main/WARN] [net.minecraft.SystemReport/]: Failed retrieving info for group graphics
+com.sun.jna.platform.win32.Win32Exception: Datei nicht gefunden.
+	at MC-BOOTSTRAP/com.sun.jna.platform@5.14.0/com.sun.jna.platform.win32.Advapi32Util.registryGetStringValue(Advapi32Util.java:769) ~[jna-platform-5.14.0.jar%23138!/:5.14.0 (b0)]
+	at MC-BOOTSTRAP/com.sun.jna.platform@5.14.0/com.sun.jna.platform.win32.Advapi32Util.registryGetStringValue(Advapi32Util.java:744) ~[jna-platform-5.14.0.jar%23138!/:5.14.0 (b0)]
+	at MC-BOOTSTRAP/com.sun.jna.platform@5.14.0/com.sun.jna.platform.win32.Advapi32Util.registryGetStringValue(Advapi32Util.java:718) ~[jna-platform-5.14.0.jar%23138!/:5.14.0 (b0)]
+	at MC-BOOTSTRAP/com.github.oshi@6.4.10/oshi.hardware.platform.windows.WindowsGraphicsCard.getGraphicsCards(WindowsGraphicsCard.java:85) ~[oshi-core-6.4.10.jar%23114!/:6.4.10]
+	at MC-BOOTSTRAP/com.github.oshi@6.4.10/oshi.hardware.platform.windows.WindowsHardwareAbstractionLayer.getGraphicsCards(WindowsHardwareAbstractionLayer.java:87) ~[oshi-core-6.4.10.jar%23114!/:6.4.10]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.SystemReport.lambda$putHardware$5(SystemReport.java:80) ~[client-1.21.1-20240808.144430-srg.jar%23241!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:87) ~[client-1.21.1-20240808.144430-srg.jar%23241!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.SystemReport.putHardware(SystemReport.java:80) ~[client-1.21.1-20240808.144430-srg.jar%23241!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.SystemReport.lambda$new$2(SystemReport.java:56) ~[client-1.21.1-20240808.144430-srg.jar%23241!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:87) ~[client-1.21.1-20240808.144430-srg.jar%23241!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.SystemReport.<init>(SystemReport.java:56) ~[client-1.21.1-20240808.144430-srg.jar%23241!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.CrashReport.<init>(CrashReport.java:32) ~[client-1.21.1-20240808.144430-srg.jar%23241!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.CrashReport.preload(CrashReport.java:206) ~[client-1.21.1-20240808.144430-srg.jar%23241!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.main.Main.main(Main.java:111) ~[client-1.21.1-20240808.144430-srg.jar%23241!/:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonLaunchHandler.runTarget(CommonLaunchHandler.java:136) ~[loader-4.0.45.jar%23153!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonLaunchHandler.clientService(CommonLaunchHandler.java:124) ~[loader-4.0.45.jar%23153!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonClientLaunchHandler.runService(CommonClientLaunchHandler.java:32) ~[loader-4.0.45.jar%23153!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonLaunchHandler.lambda$launchService$4(CommonLaunchHandler.java:118) ~[loader-4.0.45.jar%23153!/:4.0]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:30) [modlauncher-11.0.5.jar%23158!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:53) [modlauncher-11.0.5.jar%23158!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:71) [modlauncher-11.0.5.jar%23158!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.Launcher.run(Launcher.java:103) [modlauncher-11.0.5.jar%23158!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.Launcher.main(Launcher.java:74) [modlauncher-11.0.5.jar%23158!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) [modlauncher-11.0.5.jar%23158!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) [modlauncher-11.0.5.jar%23158!/:?]
+	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.run(BootstrapLauncher.java:210) [bootstraplauncher-2.0.2.jar:?]
+	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:69) [bootstraplauncher-2.0.2.jar:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at io.github.zekerzhayard.forgewrapper.installer.Main.main(Main.java:67) [ForgeWrapper-prism-2026-08-01.jar:prism-2026-08-01]
+	at org.prismlauncher.launcher.impl.StandardLauncher.launch(StandardLauncher.java:115) [NewLaunch.jar:?]
+	at org.prismlauncher.EntryPoint.listen(EntryPoint.java:129) [NewLaunch.jar:?]
+	at org.prismlauncher.EntryPoint.main(EntryPoint.java:70) [NewLaunch.jar:?]
+[26Nov2026 21:49:23.635] [main/WARN] [net.minecraft.SystemReport/]: Failed retrieving info for group physical memory
+java.lang.ClassCastException: SMBIOSMEMORYTYPE is not a UINT32 type. CIM Type is 8 and VT type is 1
+	at MC-BOOTSTRAP/com.github.oshi@6.4.10/oshi.util.platform.windows.WmiUtil.getUint32(WmiUtil.java:177) ~[oshi-core-6.4.10.jar%23114!/:6.4.10]
+	at MC-BOOTSTRAP/com.github.oshi@6.4.10/oshi.hardware.platform.windows.WindowsGlobalMemory.getPhysicalMemory(WindowsGlobalMemory.java:83) ~[oshi-core-6.4.10.jar%23114!/:6.4.10]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.SystemReport.lambda$putMemory$13(SystemReport.java:115) ~[client-1.21.1-20240808.144430-srg.jar%23241!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:87) ~[client-1.21.1-20240808.144430-srg.jar%23241!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.SystemReport.putMemory(SystemReport.java:115) ~[client-1.21.1-20240808.144430-srg.jar%23241!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.SystemReport.lambda$putHardware$6(SystemReport.java:81) ~[client-1.21.1-20240808.144430-srg.jar%23241!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:87) ~[client-1.21.1-20240808.144430-srg.jar%23241!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.SystemReport.putHardware(SystemReport.java:81) ~[client-1.21.1-20240808.144430-srg.jar%23241!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.SystemReport.lambda$new$2(SystemReport.java:56) ~[client-1.21.1-20240808.144430-srg.jar%23241!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:87) ~[client-1.21.1-20240808.144430-srg.jar%23241!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.SystemReport.<init>(SystemReport.java:56) ~[client-1.21.1-20240808.144430-srg.jar%23241!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.CrashReport.<init>(CrashReport.java:32) ~[client-1.21.1-20240808.144430-srg.jar%23241!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.CrashReport.preload(CrashReport.java:206) ~[client-1.21.1-20240808.144430-srg.jar%23241!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.main.Main.main(Main.java:111) ~[client-1.21.1-20240808.144430-srg.jar%23241!/:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonLaunchHandler.runTarget(CommonLaunchHandler.java:136) ~[loader-4.0.45.jar%23153!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonLaunchHandler.clientService(CommonLaunchHandler.java:124) ~[loader-4.0.45.jar%23153!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonClientLaunchHandler.runService(CommonClientLaunchHandler.java:32) ~[loader-4.0.45.jar%23153!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonLaunchHandler.lambda$launchService$4(CommonLaunchHandler.java:118) ~[loader-4.0.45.jar%23153!/:4.0]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:30) [modlauncher-11.0.5.jar%23158!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:53) [modlauncher-11.0.5.jar%23158!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:71) [modlauncher-11.0.5.jar%23158!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.Launcher.run(Launcher.java:103) [modlauncher-11.0.5.jar%23158!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.Launcher.main(Launcher.java:74) [modlauncher-11.0.5.jar%23158!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) [modlauncher-11.0.5.jar%23158!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) [modlauncher-11.0.5.jar%23158!/:?]
+	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.run(BootstrapLauncher.java:210) [bootstraplauncher-2.0.2.jar:?]
+	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:69) [bootstraplauncher-2.0.2.jar:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at io.github.zekerzhayard.forgewrapper.installer.Main.main(Main.java:67) [ForgeWrapper-prism-2026-08-01.jar:prism-2026-08-01]
+	at org.prismlauncher.launcher.impl.StandardLauncher.launch(StandardLauncher.java:115) [NewLaunch.jar:?]
+	at org.prismlauncher.EntryPoint.listen(EntryPoint.java:129) [NewLaunch.jar:?]
+	at org.prismlauncher.EntryPoint.main(EntryPoint.java:70) [NewLaunch.jar:?]
+[26Nov2026 21:49:23.649] [main/WARN] [oshi.util.platform.windows.PerfDataUtil/]: Failed to add PDH Counter: \Paging File(_Total)\% Usage, Error code: 0xC0000BB9
+[26Nov2026 21:49:23.649] [main/WARN] [oshi.util.platform.windows.PerfCounterQueryHandler/]: Failed to add counter for PDH counter: \Paging File(_Total)\% Usage
+[26Nov2026 21:49:23.649] [main/WARN] [oshi.util.platform.windows.PerfCounterQuery/]: Disabling further attempts to query Paging File.
+[26Nov2026 21:49:23.663] [pool-15-thread-1/INFO] [net.minecraft.server.Bootstrap/]: ModernFix reached bootstrap stage (7.187 s after launch)
+[26Nov2026 21:49:24.560] [pool-15-thread-1/WARN] [mixin/]: Static binding violation: PRIVATE @Overwrite method getTemperature in modernfix-modernfix.mixins.json:perf.remove_biome_temperature_cache.BiomeMixin from mod modernfix cannot reduce visibiliy of PUBLIC target method, visibility will be upgraded.
+[26Nov2026 21:49:24.563] [pool-15-thread-1/WARN] [mixin/]: Method overwrite conflict for getTemperature in modernfix-modernfix.mixins.json:perf.remove_biome_temperature_cache.BiomeMixin from mod modernfix, previously written by net.caffeinemc.mods.lithium.mixin.world.temperature_cache.BiomeMixin. Skipping method.
+[26Nov2026 21:49:25.917] [pool-15-thread-1/INFO] [net.minecraft.server.Bootstrap/]: Vanilla bootstrap took 2239 milliseconds
+[26Nov2026 21:49:26.262] [main/WARN] [net.minecraft.client.main.Main/]: Unrecognized user type: 
+[26Nov2026 21:49:26.393] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/Z:/home/Frederik/Downloads/PL_Port/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar%23241!/assets/.mcassetsroot' uses unexpected schema
+[26Nov2026 21:49:26.393] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/Z:/home/Frederik/Downloads/PL_Port/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar%23241!/data/.mcassetsroot' uses unexpected schema
+[26Nov2026 21:49:26.411] [Render thread/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[26Nov2026 21:49:26.420] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Setting user: asdf
+[26Nov2026 21:49:26.499] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Backend library: LWJGL version 3.3.3+5
+[26Nov2026 21:49:26.524] [Render thread/INFO] [com.mojang.blaze3d.platform.Window/]: OpenGL Vendor: ATI Technologies Inc.
+[26Nov2026 21:49:26.524] [Render thread/INFO] [com.mojang.blaze3d.platform.Window/]: OpenGL Renderer: AMD Radeon RX 7600 XT
+[26Nov2026 21:49:26.525] [Render thread/INFO] [com.mojang.blaze3d.platform.Window/]: OpenGL Version: 4.6 (Core Profile) Mesa 26.3.1-arch1.3
+[26Nov2026 21:49:26.711] [modloading-worker-0/INFO] [Veil/]: Veil is initializing.
+[26Nov2026 21:49:26.726] [modloading-worker-0/INFO] [STDOUT/]: [dev.tr7zw.trender.gui.impl.client.LibGuiClient:onInitializeClient:37]: [TRender] Initializing Client...
+[26Nov2026 21:49:26.754] [modloading-worker-0/INFO] [net.neoforged.neoforge.common.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.267, for MC 1.21.1
+[26Nov2026 21:49:26.760] [modloading-worker-0/INFO] [Railways/]: Steam 'n' Rails v1.6.13-alpha initializing! Commit hash: dev on Create version: 6.0.10 on platform: Neoforge
+[26Nov2026 21:49:26.874] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Registering common data for channel xaerolib:main!
+[26Nov2026 21:49:26.898] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Registering client data for channel xaerolib:main!
+[26Nov2026 21:49:26.914] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading primary common config for channel xaerolib:main!
+[26Nov2026 21:49:26.919] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading server config profiles for channel xaerolib:main!
+[26Nov2026 21:49:26.925] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading primary client config for channel xaerolib:main!
+[26Nov2026 21:49:26.927] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading client config profiles for channel xaerolib:main!
+[26Nov2026 21:49:26.931] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Registering common data for channel xaeroworldmap:main!
+[26Nov2026 21:49:26.967] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Registering client data for channel xaeroworldmap:main!
+[26Nov2026 21:49:26.993] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading primary common config for channel xaeroworldmap:main!
+[26Nov2026 21:49:26.996] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading server config profiles for channel xaeroworldmap:main!
+[26Nov2026 21:49:26.999] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading primary client config for channel xaeroworldmap:main!
+[26Nov2026 21:49:27.002] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading client config profiles for channel xaeroworldmap:main!
+[26Nov2026 21:49:27.042] [modloading-worker-0/INFO] [STDOUT/]: [yalter.mousetweaks.Logger:Log:6]: [Mouse Tweaks] Main.initialize()
+[26Nov2026 21:49:27.049] [modloading-worker-0/INFO] [STDOUT/]: [yalter.mousetweaks.Logger:Log:6]: [Mouse Tweaks] Initialized.
+[26Nov2026 21:49:27.357] [modloading-worker-0/INFO] [xaero.hud.minimap.MinimapLogs/]: Xaero's Minimap: World Map found!
+[26Nov2026 21:49:27.358] [modloading-worker-0/INFO] [xaero.hud.minimap.MinimapLogs/]: No Optifine!
+[26Nov2026 21:49:27.358] [modloading-worker-0/INFO] [xaero.hud.minimap.MinimapLogs/]: Xaero's Minimap: No Vivecraft!
+[26Nov2026 21:49:27.378] [modloading-worker-0/INFO] [com.simibubi.create.Create/]: Create 6.0.10 initializing! Commit hash: ac0c444d9828da3453ae8cc65338e8de063286fb
+[26Nov2026 21:49:27.394] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Registering common data for channel xaerominimap:main!
+[26Nov2026 21:49:27.421] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Registering client data for channel xaerominimap:main!
+[26Nov2026 21:49:27.449] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Loading primary common config for channel xaerominimap:main!
+[26Nov2026 21:49:27.451] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Loading server config profiles for channel xaerominimap:main!
+[26Nov2026 21:49:27.455] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Loading primary client config for channel xaerominimap:main!
+[26Nov2026 21:49:27.458] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Loading client config profiles for channel xaerominimap:main!
+[26Nov2026 21:49:27.469] [modloading-worker-0/INFO] [org.admany.quantified.core.neoforge.QuantifiedCoreNeoForge/]: Configured LWJGL stack size to 1 MiB (1048576 bytes)
+[26Nov2026 21:49:27.469] [modloading-worker-0/INFO] [org.admany.quantified.core.neoforge.QuantifiedCoreNeoForge/]: [Quantified] Quantified API starting
+[26Nov2026 21:49:27.496] [modloading-worker-0/INFO] [org.admany.quantified.core.neoforge.QuantifiedCoreNeoForge/]: Loaded flat configuration from Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\config\QuantifiedAPI\quantified_config.json
+[26Nov2026 21:49:27.499] [modloading-worker-0/INFO] [org.admany.quantified.core.neoforge.QuantifiedCoreNeoForge/]: Quantified GPU config: enabled=true, preferredBackend=VULKAN_PREFERRED, vulkanDevice=auto, openclDevice=auto, forceOpenCL=false
+[26Nov2026 21:49:27.500] [modloading-worker-0/INFO] [org.admany.quantified.core.neoforge.QuantifiedCoreNeoForge/]: [Quantified] Quantified Core Starting
+[26Nov2026 21:49:27.511] [modloading-worker-0/INFO] [org.admany.quantified.core.neoforge.QuantifiedCoreNeoForge/]: Async scheduler configured with 4 foreground and 1 background threads (12 cores detected)
+[26Nov2026 21:49:27.511] [modloading-worker-0/INFO] [org.admany.quantified.core.neoforge.QuantifiedCoreNeoForge/]: [Quantified] Quantified Async Pool Start
+[26Nov2026 21:49:27.552] [modloading-worker-0/INFO] [org.admany.quantified.core.common.cache.disk.DiskCacheManager/]: Initialized disk cache at: Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\config\QuantifiedAPI\cache
+[26Nov2026 21:49:27.580] [modloading-worker-0/INFO] [org.admany.quantified.core.neoforge.QuantifiedCoreNeoForge/]: OpenCL initialization deferred to background probe.
+[26Nov2026 21:49:27.586] [modloading-worker-0/INFO] [org.admany.quantified.core.common.gpu.backend.VulkanProbeScheduler/]: Vulkan probe scheduler armed (maxAttempts=3, initialDelayMs=0, retryDelayMs=60000)
+[26Nov2026 21:49:27.587] [modloading-worker-0/INFO] [org.admany.quantified.core.common.gpu.backend.VulkanProbeScheduler/]: Scheduling Vulkan probe attempt #1 (initial) in 0 ms
+[26Nov2026 21:49:27.588] [Quantified-Vulkan-Probe-Scheduler/INFO] [org.admany.quantified.core.common.gpu.backend.VulkanProbeScheduler/]: Running Vulkan probe attempt #1 (initial)
+[26Nov2026 21:49:27.589] [Quantified-Vulkan-Probe-Scheduler/INFO] [org.admany.quantified.core.common.gpu.backend.VulkanRuntime/]: [Vulkan][Probe 1] Reprobe requested on thread 'Quantified-Vulkan-Probe-Scheduler' (group=main')
+[26Nov2026 21:49:27.589] [Quantified-Vulkan-Probe-Scheduler/INFO] [org.admany.quantified.core.common.gpu.backend.VulkanRuntime/]: [Vulkan][Probe 1] Probe start on thread 'Quantified-Vulkan-Probe-Scheduler' LWJGL-stack=1 MiB
+[26Nov2026 21:49:27.589] [modloading-worker-0/INFO] [org.admany.quantified.core.neoforge.QuantifiedCoreNeoForge/]: Vulkan initialization deferred to background probe (isolated bundled runtime for legacy Minecraft).
+[26Nov2026 21:49:27.598] [Quantified-Vulkan-Probe-Scheduler/INFO] [org.admany.quantified.core.common.gpu.backend.VulkanRuntime/]: [Vulkan][Probe 1] Environment: os=Windows 10 10.0, arch=amd64, java=21.0.7, vendor=Microsoft, lwjgl.stack.bytes=1048576, quantified.lwjgl.stackSizeBytes=1048576, quantified.lwjgl.stackSizeKb=1024, quantified.gpuThreadStackBytes=<unset>, quantified.gpuThreadStackKb=<unset>, quantified.probeThreadStackBytes=<unset>, quantified.probeThreadStackKb=<unset>, org.lwjgl.system.stackSizeKb=1024
+[26Nov2026 21:49:27.600] [Quantified-Vulkan-Probe-Scheduler/INFO] [org.admany.quantified.core.common.gpu.backend.VulkanRuntime/]: [Vulkan][Probe 1] Loader env: VK_ICD_FILENAMES=<unset>, VK_DRIVER_FILES=<unset>, VK_LAYER_PATH=<unset>, VK_INSTANCE_LAYERS=<unset>, VK_LOADER_DEBUG=<unset>, VK_LOADER_LAYERS_DISABLE=<unset>
+[26Nov2026 21:49:27.716] [Quantified-Vulkan-Probe-Scheduler/INFO] [org.admany.quantified.core.common.gpu.backend.VulkanRuntime/]: [Vulkan][Probe 1] Launching isolated Vulkan probe: Z:\home\Frederik\Downloads\PL_Port\java\java-runtime-delta\bin\javaw.exe -Xms16m -Xmx256m -XX:MaxDirectMemorySize=128m -Xss16m -Dorg.lwjgl.system.stackSize=16384 -Dquantified.lwjgl.stackSizeKb=16384 -Dquantified.lwjgl.stackSizeBytes=16777216 -Dorg.lwjgl.system.SharedLibraryExtractPath=Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\config\QuantifiedAPI\cache\tools\vulkanProbe\natives -cp Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\config\QuantifiedAPI\cache\tools\vulkanProbe\quantified-vulkan-probe.jar;Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\config\QuantifiedAPI\cache\tools\vulkanProbe\lib\lwjgl-3.3.3-natives-linux-arm64.jar;Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\config\QuantifiedAPI\cache\tools\vulkanProbe\lib\lwjgl-3.3.3-natives-linux.jar;Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\config\QuantifiedAPI\cache\tools\vulkanProbe\lib\lwjgl-3.3.3-natives-windows.jar;Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\config\QuantifiedAPI\cache\tools\vulkanProbe\lib\lwjgl-3.3.3.jar;Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\config\QuantifiedAPI\cache\tools\vulkanProbe\lib\lwjgl-vulkan-3.3.3.jar org.admany.quantified.vulkan.probe.VulkanProbeEntrypoint [VK_LOADER_LAYERS_DISABLE=~implicit~, VK_LOADER_DEBUG=error]
+[26Nov2026 21:49:27.793] [modloading-worker-0/INFO] [org.admany.quantified.core.neoforge.QuantifiedCoreNeoForge/]: Vulkan isolated runtime classes loaded successfully for legacy Minecraft.
+[26Nov2026 21:49:27.793] [modloading-worker-0/INFO] [org.admany.quantified.core.neoforge.QuantifiedCoreNeoForge/]: All Quantified API classes successfully initialized.
+[26Nov2026 21:49:27.793] [modloading-worker-0/INFO] [org.admany.quantified.core.neoforge.QuantifiedCoreNeoForge/]: Quantified API initialized successfully.
+[26Nov2026 21:49:27.794] [modloading-worker-0/INFO] [org.admany.quantified.core.neoforge.QuantifiedCoreNeoForge/]: [Quantified] Quantified API has been called out by:
+  - [Quantified Frontend] (Version 2.2.4) at 21:49
+  - [test-mod] (Version 1.0.0) at 21:49
+[26Nov2026 21:49:27.802] [modloading-worker-0/INFO] [org.admany.quantified.core.compat.LegacyApiRegistry/]: Quantified API v2: no legacy v1.x mod integrations detected.
+[26Nov2026 21:49:27.852] [Quantified-Vulkan-Probe-Stdout/INFO] [org.admany.quantified.core.common.gpu.backend.VulkanRuntime/]: [Vulkan][Probe 1] [Subprocess] OpenJDK 64-Bit Server VM warning: Attempt to get process group affinity failed: Aufruf nicht implementiert
+[26Nov2026 21:49:27.853] [Quantified-Vulkan-Probe-Stdout/INFO] [org.admany.quantified.core.common.gpu.backend.VulkanRuntime/]: [Vulkan][Probe 1] [Subprocess] OpenJDK 64-Bit Server VM warning: Attempt to get process group affinity failed: Aufruf nicht implementiert
+[26Nov2026 21:49:27.855] [Quantified-Vulkan-Probe-Stdout/INFO] [org.admany.quantified.core.common.gpu.backend.VulkanRuntime/]: [Vulkan][Probe 1] [Subprocess] OpenJDK 64-Bit Server VM warning: Attempt to get process group affinity failed: Aufruf nicht implementiert
+[26Nov2026 21:49:27.887] [Quantified-Vulkan-Probe-Stdout/INFO] [org.admany.quantified.core.common.gpu.backend.VulkanRuntime/]: [Vulkan][Probe 1] [Subprocess] OpenJDK 64-Bit Server VM warning: Attempt to get process group affinity failed: Aufruf nicht implementiert
+[26Nov2026 21:49:27.945] [Quantified-Vulkan-Probe-Stdout/INFO] [org.admany.quantified.core.common.gpu.backend.VulkanRuntime/]: [Vulkan][Probe 1] [Subprocess] OpenJDK 64-Bit Server VM warning: Attempt to get process group affinity failed: Aufruf nicht implementiert
+[26Nov2026 21:49:27.968] [Quantified-Vulkan-Probe-Stdout/INFO] [org.admany.quantified.core.common.gpu.backend.VulkanRuntime/]: [Vulkan][Probe 1] [Subprocess] [probe] [heartbeat] startup
+[26Nov2026 21:49:27.968] [Quantified-Vulkan-Probe-Stdout/INFO] [org.admany.quantified.core.common.gpu.backend.VulkanRuntime/]: [Vulkan][Probe 1] [Subprocess] [probe] [heartbeat] pre-librarypath-config
+[26Nov2026 21:49:27.977] [Quantified-Vulkan-Probe-Stdout/INFO] [org.admany.quantified.core.common.gpu.backend.VulkanRuntime/]: [Vulkan][Probe 1] [Subprocess] [probe] java=21.0.7, vendor=Microsoft, os=Windows 10 10.0, arch=amd64
+[26Nov2026 21:49:27.981] [Quantified-Vulkan-Probe-Stdout/INFO] [org.admany.quantified.core.common.gpu.backend.VulkanRuntime/]: [Vulkan][Probe 1] [Subprocess] [probe] org.lwjgl.system.stackSizeKb=16384, quantified.lwjgl.stackSizeBytes=16777216
+[26Nov2026 21:49:27.981] [Quantified-Vulkan-Probe-Stdout/INFO] [org.admany.quantified.core.common.gpu.backend.VulkanRuntime/]: [Vulkan][Probe 1] [Subprocess] [probe] java.library.path=Z:\home\Frederik\Downloads\PL_Port\java\java-runtime-delta\bin;C:\windows\Sun\Java\bin;C:\windows\system32;C:\windows;C:\windows\system32;C:\windows;C:\windows\system32\wbem;C:\windows\system32\WindowsPowershell\v1.0;C:\Program Files\dotnet\;.
+[26Nov2026 21:49:27.981] [Quantified-Vulkan-Probe-Stdout/INFO] [org.admany.quantified.core.common.gpu.backend.VulkanRuntime/]: [Vulkan][Probe 1] [Subprocess] [probe] org.lwjgl.librarypath=<unset>
+[26Nov2026 21:49:27.981] [Quantified-Vulkan-Probe-Stdout/INFO] [org.admany.quantified.core.common.gpu.backend.VulkanRuntime/]: [Vulkan][Probe 1] [Subprocess] [probe] org.lwjgl.system.SharedLibraryExtractPath(original)=Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\config\QuantifiedAPI\cache\tools\vulkanProbe\natives
+[26Nov2026 21:49:27.981] [Quantified-Vulkan-Probe-Stdout/INFO] [org.admany.quantified.core.common.gpu.backend.VulkanRuntime/]: [Vulkan][Probe 1] [Subprocess] [probe] org.lwjgl.system.SharedLibraryExtractPath(effective)=Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\config\QuantifiedAPI\cache\tools\vulkanProbe\natives
+[26Nov2026 21:49:27.981] [Quantified-Vulkan-Probe-Stdout/INFO] [org.admany.quantified.core.common.gpu.backend.VulkanRuntime/]: [Vulkan][Probe 1] [Subprocess] [probe] [heartbeat] post-librarypath-config
+[26Nov2026 21:49:28.009] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager...
+[26Nov2026 21:49:28.012] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager took 2.228 milliseconds
+[26Nov2026 21:49:28.072] [Quantified-Vulkan-Probe-Stdout/INFO] [org.admany.quantified.core.common.gpu.backend.VulkanRuntime/]: [Vulkan][Probe 1] [Subprocess] [probe] loader.path=C:\windows\system32\vulkan-1.dll
+[26Nov2026 21:49:28.073] [Quantified-Vulkan-Probe-Stdout/INFO] [org.admany.quantified.core.common.gpu.backend.VulkanRuntime/]: [Vulkan][Probe 1] [Subprocess] [probe] [heartbeat] pre-VK-init
+[26Nov2026 21:49:28.161] [Quantified-Vulkan-Probe-Stdout/INFO] [org.admany.quantified.core.common.gpu.backend.VulkanRuntime/]: [Vulkan][Probe 1] [Subprocess] [probe] VK init OK
+[26Nov2026 21:49:28.161] [Quantified-Vulkan-Probe-Stdout/INFO] [org.admany.quantified.core.common.gpu.backend.VulkanRuntime/]: [Vulkan][Probe 1] [Subprocess] [probe] [heartbeat] post-VK-init-ok
+[26Nov2026 21:49:28.161] [Quantified-Vulkan-Probe-Stdout/INFO] [org.admany.quantified.core.common.gpu.backend.VulkanRuntime/]: [Vulkan][Probe 1] [Subprocess] [probe] [heartbeat] pre-vkEnumerateInstanceVersion
+[26Nov2026 21:49:28.203] [Quantified-Vulkan-Probe-Stdout/INFO] [org.admany.quantified.core.common.gpu.backend.VulkanRuntime/]: [Vulkan][Probe 1] [Subprocess] [probe] vkEnumerateInstanceVersion -> VK_SUCCESS, version=1.4.0
+[26Nov2026 21:49:28.203] [Quantified-Vulkan-Probe-Stdout/INFO] [org.admany.quantified.core.common.gpu.backend.VulkanRuntime/]: [Vulkan][Probe 1] [Subprocess] [probe] [heartbeat] pre-vkCreateInstance-1.3.0
+[26Nov2026 21:49:28.215] [Quantified-Vulkan-Probe-Stdout/INFO] [org.admany.quantified.core.common.gpu.backend.VulkanRuntime/]: [Vulkan][Probe 1] [Subprocess] [probe] vkCreateInstance(1.3.0) -> VK_SUCCESS
+[26Nov2026 21:49:28.259] [Quantified-Vulkan-Probe-Stdout/INFO] [org.admany.quantified.core.common.gpu.backend.VulkanRuntime/]: [Vulkan][Probe 1] [Subprocess] [probe] vkCreateDevice(AMD Radeon RX 7600 XT) -> VK_SUCCESS on AMD Radeon RX 7600 XT
+[26Nov2026 21:49:28.260] [Quantified-Vulkan-Probe-Stdout/INFO] [org.admany.quantified.core.common.gpu.backend.VulkanRuntime/]: [Vulkan][Probe 1] [Subprocess] [probe] [heartbeat] done
+[26Nov2026 21:49:28.260] [Quantified-Vulkan-Probe-Stdout/INFO] [org.admany.quantified.core.common.gpu.backend.VulkanRuntime/]: [Vulkan][Probe 1] [Subprocess] {"ok":true,"code":"ok","maxApiVersion":4210688,"selectedApiVersion":4206592,"devices":[{"id":"amdamdradeonrx7600xt","name":"AMD Radeon RX 7600 XT","vendor":"AMD","deviceType":2,"localMemoryBytes":17163091968,"softwareAdapter":false}]}
+[26Nov2026 21:49:28.276] [Quantified-Vulkan-Probe-Scheduler/INFO] [org.admany.quantified.core.common.gpu.backend.VulkanRuntime/]: [Vulkan][Probe 1] Isolated Vulkan probe succeeded; in-process LWJGL Vulkan binding is not present, so execution will use the isolated bundled runtime
+[26Nov2026 21:49:28.290] [Quantified-Vulkan-Probe-Scheduler/INFO] [org.admany.quantified.core.common.gpu.backend.VulkanRuntime/]: [Quantified][GPU Startup][Vulkan] probe=1 inProcessAvailable=false executionCandidate=true mode=ISOLATED inProcessBindings=false embeddedProbeBundle=true devices=AMD Radeon RX 7600 XT/AMD/hardware reason=Isolated Vulkan probe succeeded; in-process LWJGL Vulkan binding is not present, so execution will use the isolated bundled runtime
+[26Nov2026 21:49:28.293] [Quantified-Vulkan-Probe-Scheduler/INFO] [org.admany.quantified.core.common.gpu.backend.VulkanProbeScheduler/]: Vulkan probe succeeded on attempt #1 (initial) for AMD Radeon RX 7600 XT
+[26Nov2026 21:49:28.382] [Quantified-Vulkan-Isolated/INFO] [org.admany.quantified.core.common.vulkan.core.VulkanInProcessManager/]: [Vulkan] Suppressing implicit Vulkan layers for Vulkan instance creation using VK_LOADER_LAYERS_DISABLE=~implicit~
+[26Nov2026 21:49:28.427] [Quantified-Vulkan-Isolated/INFO] [org.admany.quantified.core.common.vulkan.core.VulkanInProcessManager/]: [Vulkan] Float controls: rte32=true, preserveZeroInfNan32=true, denormPreserve32=true, denormFtz32=true, denormIndependence=32bit-only, roundingIndependence=32bit-only, strictFloat32=true
+[26Nov2026 21:49:28.463] [modloading-worker-0/INFO] [dev.tonimatas.mekanismcurios.MekanismCurios/]: Mekanism Curios initialized successfully.
+[26Nov2026 21:49:28.499] [Quantified-Vulkan-Isolated/INFO] [org.admany.quantified.core.common.vulkan.core.VulkanInProcessManager/]: Vulkan initialized on device: AMD Radeon RX 7600 XT
+[26Nov2026 21:49:28.499] [Quantified-Vulkan-Isolated/INFO] [org.admany.quantified.core.common.gpu.backend.VulkanProbeScheduler/]: Vulkan isolated runtime initialized successfully (initial)
+[26Nov2026 21:49:28.547] [modloading-worker-0/INFO] [Railways/]: Registered bogey styles from railways
+[26Nov2026 21:49:28.698] [modloading-worker-0/INFO] [Railways/]: Registering data fixers
+[26Nov2026 21:49:29.160] [modloading-worker-0/INFO] [dev.ryanhcode.sable.Sable/]: Sable loaded!
+[26Nov2026 21:49:29.172] [modloading-worker-0/WARN] [dev.ryanhcode.sable.Sable/]: NOTE: Sable is loaded with Flywheel. Sable contains extensive shader overrides and a full light-storage replacement. Expect this to cause compatibility issues. If issues arise, please report them to the Sable issue tracker (https://github.com/ryanhcode/sable/issues) instead of the Flywheel issue tracker.
+[26Nov2026 21:49:29.281] [modloading-sync-worker/INFO] [pneumaticcraft/]: Third party integration activated for [jei,mekanism,curios,create]
+[26Nov2026 21:49:30.979] [Render thread/INFO] [tacz/GunPackFinder]: Start scanning for gun packs in Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\tacz
+[26Nov2026 21:49:31.262] [Render thread/INFO] [tacz/GunPackFinder]: - tacz_default_gun, Main namespace: tacz
+[26Nov2026 21:49:31.262] [Render thread/INFO] [tacz/GunPackFinder]: Found 1 possible gunpack(s) and added them to resource set.
+[26Nov2026 21:49:31.515] [Render thread/INFO] [Veil/]: GL Debug supported
+[26Nov2026 21:49:32.538] [Render thread/INFO] [net.minecraft.server.packs.resources.ReloadableResourceManager/]: Reloading ResourceManager: tacz_resources, vanilla, mod_resources, mod/sodium, mod/ae2jeiintegration, mod/fabric_renderer_api_v1, mod/sodium_extra, mod/mekagenjei, mod/geckolib, mod/lithium, mod/aeronautics, mod/xaerolib, mod/tacz, mod/aeronautics_bundled, mod/trender, mod/mekanism, mod/mekaweapons, mod/xaeroworldmap, mod/controlling, mod/neoforge, mod/modernfix, mod/fabric_block_view_api_v2, mod/veil, mod/pneumaticcraft, mod/mekajadeupgrade, mod/simulated, mod/mcjtylib, mod/rftoolsbase, mod/guideme, mod/railways, mod/mekanismgenerators, mod/rftoolspower, mod/offroad, mod/glodium, mod/rftoolsutility, mod/fabric_api_base, mod/mousetweaks, mod/jade, mod/ae2, mod/ae2wtlib, mod/createappliedkinetics, mod/appliedpneumatics, mod/extendedae, mod/mekanism_lasers, mod/reeses_sodium_options, mod/rftoolsbuilder, mod/curios, mod/mekanismcurios, mod/flywheel, mod/ponder, mod/create, mod/sable, mod/loconautics, mod/sablecompanion, mod/simplebedrockmodel, mod/xaerominimap, mod/rftoolsstorage, mod/searchables, mod/rftoolscontrol, mod/smithingtemplateviewer, mod/jei_mekanism_multiblocks, mod/entityculling, mod/ae2addonlib, mod/advanced_ae, mod/ae2wtlib_api, mod/mekanismtools, mod/appleskin, mod/ferritecore, mod/transition, mod/fabric_rendering_data_attachment_v1, mod/quantified, mod/enchantablemekasuit, mod/appmek, mod/shulkerboxtooltip, mod/mezz_config, mod/jei, mod/aerowarptics, mod/jei_biome, mod/jei_structures, mod/tacz_c, loconautics_color_variants_assets
+[26Nov2026 21:49:32.554] [Worker-ResourceReload-5/INFO] [xaero.lib.XaeroLib/]: Loading XaeroLib common 1/2!
+[26Nov2026 21:49:32.556] [Worker-ResourceReload-6/INFO] [pneumaticcraft/]: PneumaticCraft: Repressurized is loading!
+[26Nov2026 21:49:32.558] [Worker-ResourceReload-7/INFO] [mekanism.common.Mekanism/]: Version 10.7.19 initializing...
+[26Nov2026 21:49:32.563] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [controlling] Starting version check at https://updates.blamejared.com/get?n=controlling&gv=1.21.1&ml=neoforge
+[26Nov2026 21:49:32.596] [Worker-ResourceReload-7/INFO] [mekanism.common.Mekanism/]: Initialized HolidayManager.
+[26Nov2026 21:49:32.621] [Quantified-OpenCL-Probe/INFO] [org.admany.quantified.core.common.opencl.core.OpenCLRuntime/]: [OpenCL][Probe 1] Launching isolated OpenCL probe: Z:\home\Frederik\Downloads\PL_Port\java\java-runtime-delta\bin\javaw.exe -Xms16m -Xmx256m -Xss16m -Dorg.lwjgl.opencl.explicitInit=true -Dorg.lwjgl.system.stackSize=16384 -Dorg.lwjgl.system.SharedLibraryExtractPath=Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\config\QuantifiedAPI\cache\tools\openclProbe\natives -cp Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\config\QuantifiedAPI\cache\tools\openclProbe\quantified-opencl-probe.jar;Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\config\QuantifiedAPI\cache\tools\openclProbe\lib\lwjgl-3.3.3-natives-linux-arm64.jar;Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\config\QuantifiedAPI\cache\tools\openclProbe\lib\lwjgl-3.3.3-natives-linux.jar;Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\config\QuantifiedAPI\cache\tools\openclProbe\lib\lwjgl-3.3.3-natives-windows.jar;Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\config\QuantifiedAPI\cache\tools\openclProbe\lib\lwjgl-3.3.3.jar;Z:\home\Frederik\Downloads\PL_Port\instances\1.21.1\minecraft\config\QuantifiedAPI\cache\tools\openclProbe\lib\lwjgl-opencl-3.3.3.jar org.admany.quantified.opencl.probe.OpenCLProbeEntrypoint
+[26Nov2026 21:49:32.623] [Worker-ResourceReload-7/INFO] [mekanism.common.Mekanism/]: Fake player readout: UUID = 46e82cd0-d480-3d48-800a-77431ede078e, name = [Mekanism]
+[26Nov2026 21:49:32.623] [Worker-ResourceReload-7/INFO] [mekanism.common.Mekanism/]: Mod loaded.
+[26Nov2026 21:49:32.625] [Worker-ResourceReload-7/INFO] [mekanism.common.Mekanism/]: Loaded 'Mekanism: Tools' module.
+[26Nov2026 21:49:32.625] [Worker-ResourceReload-7/INFO] [mekanism.common.Mekanism/]: Loaded 'Mekanism: Generators' module.
+[26Nov2026 21:49:32.757] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [controlling] Found status: BETA Current: 19.0.5 Target: 19.0.5
+[26Nov2026 21:49:32.757] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [pneumaticcraft] Starting version check at https://raw.githubusercontent.com/TeamPneumatic/pnc-repressurized/1.21/release_info.json
+[26Nov2026 21:49:32.788] [Quantified-OpenCL-Probe-Stdout/INFO] [org.admany.quantified.core.common.opencl.core.OpenCLRuntime/]: [OpenCL][Probe 1] [Subprocess] OpenJDK 64-Bit Server VM warning: Attempt to get process group affinity failed: Aufruf nicht implementiert
+[26Nov2026 21:49:32.789] [Quantified-OpenCL-Probe-Stdout/INFO] [org.admany.quantified.core.common.opencl.core.OpenCLRuntime/]: [OpenCL][Probe 1] [Subprocess] OpenJDK 64-Bit Server VM warning: Attempt to get process group affinity failed: Aufruf nicht implementiert
+[26Nov2026 21:49:32.797] [Quantified-OpenCL-Probe-Stdout/INFO] [org.admany.quantified.core.common.opencl.core.OpenCLRuntime/]: [OpenCL][Probe 1] [Subprocess] OpenJDK 64-Bit Server VM warning: Attempt to get process group affinity failed: Aufruf nicht implementiert
+[26Nov2026 21:49:32.827] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [pneumaticcraft] Found status: AHEAD Current: 8.2.24 Target: null
+[26Nov2026 21:49:32.831] [Quantified-OpenCL-Probe-Stdout/INFO] [org.admany.quantified.core.common.opencl.core.OpenCLRuntime/]: [OpenCL][Probe 1] [Subprocess] OpenJDK 64-Bit Server VM warning: Attempt to get process group affinity failed: Aufruf nicht implementiert
+[26Nov2026 21:49:32.894] [Worker-ResourceReload-9/ERROR] [net.minecraft.Util/]: Invalid path in pack: railways:models/block/bogey/wide/scotch_yoke/Broad_Gauge_L_0-2-0.bbmodel, ignoring
+[26Nov2026 21:49:32.911] [Quantified-OpenCL-Probe-Stdout/INFO] [org.admany.quantified.core.common.opencl.core.OpenCLRuntime/]: [OpenCL][Probe 1] [Subprocess] OpenJDK 64-Bit Server VM warning: Attempt to get process group affinity failed: Aufruf nicht implementiert
+[26Nov2026 21:49:32.975] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [ae2wtlib] Starting version check at https://api.modrinth.com/updates/applied-energistics-2-wireless-terminals/forge_updates.json?neoforge=only
+[26Nov2026 21:49:33.108] [Worker-ResourceReload-1/ERROR] [net.minecraft.Util/]: Invalid path in pack: byg:textures/block/track/TODO.txt, ignoring
+[26Nov2026 21:49:33.122] [Worker-ResourceReload-1/ERROR] [net.minecraft.Util/]: Invalid path in pack: appliedpneumatics:textures/item/README.md, ignoring
+[26Nov2026 21:49:33.122] [Worker-ResourceReload-1/ERROR] [net.minecraft.Util/]: Invalid path in pack: appliedpneumatics:textures/item/led/README.md, ignoring
+[26Nov2026 21:49:33.214] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [ae2wtlib] Found status: UP_TO_DATE Current: 19.5.1 Target: null
+[26Nov2026 21:49:33.214] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [create] Starting version check at https://api.modrinth.com/updates/create/forge_updates.json?neoforge=only
+[26Nov2026 21:49:33.220] [Worker-ResourceReload-8/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_all_no_pua-15.1.05.hex, loading
+[26Nov2026 21:49:33.255] [Quantified-OpenCL-Probe-Stdout/INFO] [org.admany.quantified.core.common.opencl.core.OpenCLRuntime/]: [OpenCL][Probe 1] [Subprocess] {"ok":true,"devices":[{"id":"advancedmicrodevicesincgfx1102","name":"gfx1102","vendor":"Advanced Micro Devices, Inc.","type":"DISCRETE","vramBytes":17163091968,"computeUnits":16,"supportsOpenCL32":false,"supportsOpenCL12":true}]}
+[26Nov2026 21:49:33.342] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [create] Found status: OUTDATED Current: 6.0.10 Target: 6.0.10+mc1.21.1
+[26Nov2026 21:49:33.342] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [searchables] Starting version check at https://updates.blamejared.com/get?n=searchables&gv=1.21.1&ml=neoforge
+[26Nov2026 21:49:33.415] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [searchables] Found status: BETA Current: 1.0.2 Target: 1.0.2
+[26Nov2026 21:49:33.415] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [appmek] Starting version check at https://api.modrinth.com/updates/applied-mekanistics/forge_updates.json
+[26Nov2026 21:49:33.469] [Render thread/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:shoot_cool_down for minecraft:living_entity
+[26Nov2026 21:49:33.470] [Render thread/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:melee_cool_down for minecraft:living_entity
+[26Nov2026 21:49:33.470] [Render thread/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:reload_state for minecraft:living_entity
+[26Nov2026 21:49:33.470] [Render thread/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:aiming_progress for minecraft:living_entity
+[26Nov2026 21:49:33.470] [Render thread/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:draw_cool_down for minecraft:living_entity
+[26Nov2026 21:49:33.470] [Render thread/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:is_aiming for minecraft:living_entity
+[26Nov2026 21:49:33.471] [Render thread/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:sprint_time for minecraft:living_entity
+[26Nov2026 21:49:33.471] [Render thread/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:is_bolting for minecraft:living_entity
+[26Nov2026 21:49:33.471] [Render thread/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:throwable_using for minecraft:living_entity
+[26Nov2026 21:49:33.555] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [appmek] Found status: BETA Current: 1.6.3 Target: null

@@ -1,0 +1,25 @@
+filename = 'rftoolsbase-1.21-6.0.12.jar'
+name = 'RFTools Base'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = 'RFToolsBase - 1.21-6.0.12'
+
+[download]
+hash = 'a1d4b4ad94623def2c2ac824b9dfcffee090ac7c'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9753020
+project-id = 326041
+
+[[x-prismlauncher-dependencies]]
+addonId = '245211'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '233105'
+type = 'REQUIRED'

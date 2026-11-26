@@ -1,0 +1,18 @@
+filename = 'ukulib-fabric-2.2.1+26.3.jar'
+name = 'ukulib'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '2.2.1+26.3-fabric'
+
+[download]
+hash = 'dfbab76c1f42bc16f07d01a0a92a5bc480e70e2d80ed013f1ebf5885609c8b716b2c44830c992b1f74c710d1fa1e2153a54a84c7c94e83c63201bb6031bde10d'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Y8uFrUil/versions/CzNkLp0r/ukulib-fabric-2.2.1%2B26.3.jar'
+
+[update.modrinth]
+mod-id = 'Y8uFrUil'
+version = 'CzNkLp0r'

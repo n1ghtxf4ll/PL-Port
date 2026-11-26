@@ -1,0 +1,25 @@
+filename = 'MekanismWeapons-1.21.1-4.3.jar'
+name = 'Mekanism: Weapons'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'MekanismWeapons-1.21.1-4.3.jar'
+
+[download]
+hash = '8c921d26a40813eab834d84d020ed85ef6b7b8f6'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8951656
+project-id = 929829
+
+[[x-prismlauncher-dependencies]]
+addonId = '268560'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '309927'
+type = 'OPTIONAL'
