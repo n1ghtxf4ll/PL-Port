@@ -98,3 +98,73 @@
 [Quantified] [OpenCL] GPU detected: AMD Radeon RX 7600 XT
 [Quantified] [OpenCL] OpenCL probe triggered (OpenGL context ready)
 [Quantified] [Vulkan] Vulkan probe triggered (OpenGL context ready)
+[Quantified] Quantified API starting
+[Quantified] Quantified Core Starting
+[Quantified] Quantified Async Pool Start
+[Quantified] Quantified GPU Acceleration Starting
+[Quantified] [OpenCL] Background probe scheduled
+[Quantified] OpenCL probe deferred (background)
+[Quantified] [Vulkan] Background probe pending
+[Quantified] [Vulkan] Vulkan probe scheduler armed (maxAttempts=3, initialDelayMs=0, retryDelayMs=60000)
+[Quantified] [Vulkan] Probe scheduled - attempt 1 (initial) in 0 ms
+[Quantified] Vulkan probe deferred (background, isolated legacy runtime)
+[Quantified] [Vulkan] Probe scheduler armed
+[Quantified] Quantified API WebPanel starting
+[Quantified] Forcing API class initialization
+[Quantified] OpenCL core classes loaded
+[Quantified] Vulkan isolated runtime loaded for legacy Minecraft
+[Quantified] API classes initialized successfully
+[Quantified] [Vulkan] Probe succeeded - AMD Radeon RX 7600 XT (attempt 1, trigger: initial)
+[Quantified] [Vulkan] Isolated runtime ready (initial)
+[Quantified] [OpenCL] Isolated acceleration ready - gfx1102
+[Quantified] [OpenCL] Acceleration ready - attempt 1 (trigger: initial)
+[Quantified] [OpenCL] GPU detected: AMD Radeon RX 7600 XT
+[Quantified] [OpenCL] OpenCL probe triggered (OpenGL context ready)
+[Quantified] [Vulkan] Vulkan probe triggered (OpenGL context ready)
+[Quantified] Quantified API starting
+[Quantified] Quantified Core Starting
+[Quantified] Quantified Async Pool Start
+[Quantified] Quantified GPU Acceleration Starting
+[Quantified] [OpenCL] Background probe scheduled
+[Quantified] OpenCL probe deferred (background)
+[Quantified] [Vulkan] Background probe pending
+[Quantified] [Vulkan] Vulkan probe scheduler armed (maxAttempts=3, initialDelayMs=0, retryDelayMs=60000)
+[Quantified] [Vulkan] Probe scheduled - attempt 1 (initial) in 0 ms
+[Quantified] Vulkan probe deferred (background, isolated legacy runtime)
+[Quantified] [Vulkan] Probe scheduler armed
+[Quantified] Quantified API WebPanel starting
+[Quantified] Forcing API class initialization
+[Quantified] OpenCL core classes loaded
+[Quantified] Vulkan isolated runtime loaded for legacy Minecraft
+[Quantified] API classes initialized successfully
+[Quantified] [Vulkan] Probe succeeded - AMD Radeon RX 7600 XT (attempt 1, trigger: initial)
+[Quantified] [Vulkan] Isolated runtime ready (initial)
+[Quantified] [OpenCL] Isolated acceleration ready - gfx1102
+[Quantified] [OpenCL] Acceleration ready - attempt 1 (trigger: initial)
+[Quantified] [OpenCL] GPU detected: AMD Radeon RX 7600 XT
+[Quantified] [OpenCL] OpenCL probe triggered (OpenGL context ready)
+[Quantified] [Vulkan] Vulkan probe triggered (OpenGL context ready)
+[Quantified] [Vulkan] Vulkan probe triggered (client world ready: minecraft:overworld)
+[Quantified] Quantified API starting
+[Quantified] Quantified Core Starting
+[Quantified] Quantified Async Pool Start
+[Quantified] Quantified GPU Acceleration Starting
+[Quantified] [OpenCL] Background probe scheduled
+[Quantified] OpenCL probe deferred (background)
+[Quantified] [Vulkan] Background probe pending
+[Quantified] [Vulkan] Vulkan probe scheduler armed (maxAttempts=3, initialDelayMs=0, retryDelayMs=60000)
+[Quantified] [Vulkan] Probe scheduled - attempt 1 (initial) in 0 ms
+[Quantified] Vulkan probe deferred (background, isolated legacy runtime)
+[Quantified] [Vulkan] Probe scheduler armed
+[Quantified] Quantified API WebPanel starting
+[Quantified] Forcing API class initialization
+[Quantified] OpenCL core classes loaded
+[Quantified] Vulkan isolated runtime loaded for legacy Minecraft
+[Quantified] API classes initialized successfully
+[Quantified] [Vulkan] Probe succeeded - AMD Radeon RX 7600 XT (attempt 1, trigger: initial)
+[Quantified] [Vulkan] Isolated runtime ready (initial)
+[Quantified] [OpenCL] Isolated acceleration ready - gfx1102
+[Quantified] [OpenCL] Acceleration ready - attempt 1 (trigger: initial)
+[Quantified] [OpenCL] GPU detected: AMD Radeon RX 7600 XT
+[Quantified] [OpenCL] OpenCL probe triggered (OpenGL context ready)
+[Quantified] [Vulkan] Vulkan probe triggered (OpenGL context ready)
