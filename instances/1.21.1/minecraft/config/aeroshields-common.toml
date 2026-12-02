@@ -1,0 +1,34 @@
+[mountedShield]
+	#Mounted shield stand-off in blocks on the X axis.
+	#Default: 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 16.0
+	xOffset = 1.0
+	#Mounted shield stand-off in blocks on the Y/vertical axis.
+	#Default: 2.0
+	# Default: 2.0
+	# Range: 0.0 ~ 16.0
+	yOffset = 2.0
+	#Mounted shield stand-off in blocks on the Z axis.
+	#Default: 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 16.0
+	zOffset = 1.0
+
+[newGeneratorDefaults]
+	#Default mob permission copied into NEWLY PLACED generators only.
+	#Changing this does not overwrite generators that already exist.
+	#false = mobs are blocked by default.
+	allowMobs = false
+	#Default projectile permission copied into NEWLY PLACED generators only.
+	#Changing this does not overwrite generators that already exist.
+	#false = arrows/tridents/fireballs/etc. are blocked by default.
+	allowProjectiles = false
+
+[power]
+	#Create rotational stress consumed by an ACTIVE Shield Generator, in SU.
+	#The generator still requires non-zero rotational speed to work.
+	#Default: 2048 SU
+	# Default: 2048
+	# Range: 0 ~ 1000000
+	stressUnits = 2048

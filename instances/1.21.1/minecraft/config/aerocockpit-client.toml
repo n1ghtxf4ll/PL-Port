@@ -1,0 +1,240 @@
+#Kask HUD'u
+[hud]
+	#HUD acilista goruntulensin mi.
+	#Oyun icinde /aerohud ekran komutu ile gecici olarak acilip
+	#kapatilabilir. Ayni isi yapan tus (Kask HUD'unu Ac/Kapat)
+	#VARSAYILAN OLARAK BOSTUR; istersen Kumanda ayarlarindan ata.
+	enabled = true
+	betaNoticeShown = false
+	#Beta/yenilikler ekraninin son gosterildigi surum.
+	noticeVersion = "1.6.0"
+	#Oyun acilirken Modrinth'te yeni surum ara.
+	updateCheck = true
+	#Kullanilmiyor: guncellemeler GitHub Releases (Antunedev/AeroCockpit) uzerinden okunur.
+	updateSlug = "aerocockpit"
+	#Atlanan surum numarasi.
+	skippedUpdate = ""
+
+#Tus atamalari
+[keys]
+	#AeroCockpit tuslari Minecraft Kontroller menusunde DEGIL, kokpitteki
+	#Caps menusunde ayarlanir ve burada saklanir. Elle duzenlemek gerekmez.
+	#Bicim: isim=tus;isim=tus (yalnizca varsayilandan farkli olanlar).
+	bindings = ""
+	#KEYBOARD, XBOX, PLAYSTATION ya da HOTAS. Caps menusunden secilir;
+	#joystick acik/kapali ve gamepad eslemesi buna gore ayarlanir.
+	#Allowed Values: KEYBOARD, XBOX, PLAYSTATION, HOTAS
+	device = "KEYBOARD"
+	#true: surus modunda fareyi cevirdigin yone ucak doner (War Thunder
+	#tarzi fare yonlendirme). Etrafa bakmak icin serbest bakis tusunu kullan.
+	mouseAim = false
+	#Fare yonlendirme hassasiyeti (1.0 = varsayilan).
+	# Default: 1.0
+	# Range: 0.1 ~ 5.0
+	mouseAimSensitivity = 1.0
+	#Sonic boom hiz esigi (blok/sn).
+	# Default: 100
+	# Range: 100 ~ 3000
+	sonicBoomSpeed = 100
+	#Kiyafetsiz G dayanimi (onda bir G; 45 = 4.5 G).
+	# Default: 45
+	# Range: 30 ~ 120
+	gTolerance = 45
+	#G altinda dayanma suresi (yuzde; 200 = iki kat uzun).
+	# Default: 100
+	# Range: 25 ~ 300
+	gEndurance = 100
+	#Mod yelkenlerinin kaldirma ve surukleme kuvveti (yuzde; 200 = iki kat).
+	#Fizik sunucuda: yalniz OP ya da tek oyunculu dunyanin sahibi degistirebilir.
+	# Default: 100
+	# Range: 10 ~ 500
+	sailForce = 100
+	#Kasktayken G altinda nefes sesleri.
+	gBreathing = true
+	#Gostergelerde hiz birimi: KT, KMH, MPH, MS.
+	#Allowed Values: KT, KMH, MPH, MS
+	speedUnit = "KT"
+	#Gostergelerde irtifa birimi: FT ya da M.
+	#Allowed Values: FT, M
+	altUnit = "FT"
+	#Alt gostergeler: THRT, FUEL, AoA, GEAR.
+	cockpitGauges = true
+	#Sag ustte motor ve yakit paneli.
+	engineInfo = true
+	#Serbest bakis birakilinca kafa one doner.
+	lookRecenter = true
+	#Fareyle surus: kol fare durunca ortaya doner.
+	stickAutoCenter = true
+	#Kolun ortaya donus hizi (yuzde).
+	# Default: 100
+	# Range: 10 ~ 300
+	stickReturnSpeed = 100
+	#Caps menusunun boyutu (yuzde).
+	# Default: 100
+	# Range: 50 ~ 150
+	menuScale = 100
+	#Sonic boom acik mi.
+	sonicBoomEnabled = true
+	#G etkileri (gozde kararma vb.) acik mi.
+	gEffectsEnabled = true
+	#Kamera podu goruntusu (MFD) cizilsin mi. Shader paketi aciksa kendiliginden kapanir.
+	podViewEnabled = true
+	#Copycat kanat ve pilonlarin gorunur kaldigi en uzak mesafe (blok).
+	# Default: 256
+	# Range: 64 ~ 1024
+	partViewDistance = 256
+	#AeroCockpit seslerinin seviyesi (yuzde).
+	# Default: 100
+	# Range: 0 ~ 200
+	modVolume = 100
+	#Fuze seslerinin seviyesi (yuzde).
+	# Default: 100
+	# Range: 0 ~ 200
+	missileVolume = 100
+	#Motor seslerinin seviyesi (yuzde).
+	# Default: 100
+	# Range: 0 ~ 200
+	engineVolume = 100
+	#Yukseklik gostergesinin 0 feet sayildigi dunya y degeri (varsayilan deniz seviyesi 63).
+	# Default: 63
+	# Range: -64 ~ 320
+	altitudeZeroY = 63
+	#HUD rengi: GREEN, TURQUOISE, BLUE, WHITE, PURPLE.
+	#Allowed Values: GREEN, TURQUOISE, BLUE, WHITE, PURPLE
+	hudColor = "GREEN"
+	#Modun dili: AUTO (oyunun dili), TURKISH, ENGLISH, RUSSIAN, CHINESE.
+	#Allowed Values: AUTO, TURKISH, ENGLISH, RUSSIAN, CHINESE
+	language = "AUTO"
+	#Kask HUD pencere konumlari (Ayarlar > HUD Duzeni ile surukleyerek).
+	hudLayout = ""
+
+#RWR sesleri (kokpitteki Ayarlar bolumunden de acilip kapatilir).
+#Avionik acilis sesi her zaman calar, burada degildir.
+[sounds]
+	rwr_new_contact = true
+	rwr_locked = true
+	stt_lock = true
+	rwr_launch = true
+	rwr_evade = true
+
+#Joystick / gamepad
+#Aygit YOKSA hicbir sey degismez: eksenler sifir kalir ve ucus
+#tamamen klavyeden surulur. Eksen numaralarini ogrenmek icin
+#oyun icinde /aerojoy yaz - numaralar aygittan aygita degisir
+#ve tahmin edilemez.
+[joystick]
+	#Joystick okunsun mu. Kapatmak GLFW cagrilarini tamamen durdurur;
+	#bir surucu ile catisma yasanirsa ilk denenecek yer burasi.
+	enabled = true
+	#Kullanilacak aygitin GLFW/SDL GUID'i. BOS ise ilk takili aygit.
+	#Numara (slot) ile degil GUID ile bagliyoruz cunku slot, takma
+	#sirasina gore degisir: ikinci bir aygit taktiginda butun
+	#atamalarin baska bir aygita kaymasi boyle onleniyor.
+	guid = ""
+	#Aygit gamepad olarak taniniyorsa SDL esleme tablosunu kullan.
+	#Boylece her kumandada cubuklar ve tuslar ayni yerdedir ve
+	#asagidaki eksen numaralari o aygit icin GECERSIZDIR.
+	#Gamepad'i elle eslemek istersen false yap.
+	gamepadMapping = true
+	#Buton -> komut eslemesi: "numara=komut" ciftleri, virgulle.
+	#Komutlar: fire, cycle_weapon, cycle_lock, master_arm, camera,
+	#countermeasure, eject, mfd_page.
+	#Varsayilan SDL gamepad duzenidir; gercek bir joystickte
+	#numaralar bambaska olacaktir - /aerojoy basili butonu gosterir.
+	#ELLE DUZENLEMEK ZORUNDA DEGILSIN: /aerojoy butonlar ekrani acar,
+	#satira tiklayip butona basmak yeter. Numarayi biliyorsan
+	#/aerojoy ata <eylem> <buton> de ayni isi yapar. Bu satir oyun
+	#icinden yeniden yazilir ve buton numarasi artan sirada normallesir.
+	#Tek satirlik metin secildi cunku liste ayarlarinin bicimi
+	#surumler arasi degisiyor; tek bir metin her yerde ayni sekilde
+	#okunuyor ve elle duzenlemesi kolay.
+	buttons = "0=fire,1=countermeasure,2=cycle_lock,3=cycle_weapon,5=mfd_page,6=gear,7=master_arm,10=eject,11=flap_up,13=flap_down"
+
+	#Ham eksen numaralari - yalnizca gamepad eslemesi KULLANILMAYAN
+	#aygitlar icin. -1 = atanmamis.
+	#Varsayilanlar yaygin tek kollu HOTAS duzeni: X=yatis,
+	#Y=yunuslama, burgu=rot, surgu=gaz.
+	[joystick.axes]
+		# Default: 0
+		# Range: -1 ~ 31
+		roll = 0
+		# Default: 1
+		# Range: -1 ~ 31
+		pitch = 1
+		# Default: 2
+		# Range: -1 ~ 31
+		yaw = 2
+		# Default: 3
+		# Range: -1 ~ 31
+		throttle = 3
+		rollInvert = false
+		#Varsayilan KAPALI ve oyle kalmali: GLFW'de cubugu GERI cekmek
+		#Y eksenini artiya goturur, bizde de +1 burun YUKARI demektir.
+		#Yani ters cevirmeden zaten gercek cubukla ayni yonde calisir.
+		pitchInvert = false
+		yawInvert = false
+		#Cok sayida HOTAS surgusu ILERI itildiginde AZALAN deger okur.
+		throttleInvert = false
+
+	#Olu bolge ve egri
+	[joystick.feel]
+		#Merkez olu bolgesi. Cubuk merkezde tam sifir OKUMAZ; olu bolge
+		#olmadan ucak, ele dokunulmadan yavasca yatar.
+		#KIRPMA degil YENIDEN OLCEKLEME olarak uygulanir: olu bolgeden
+		#cikan cubuk sifirdan baslar, basamakla degil - yoksa her ince
+		#duzeltmede once bosluk sonra sicrama hissedilirdi.
+		# Default: 0.06
+		# Range: 0.0 ~ 0.5
+		deadzone = 0.06
+		#Egri: 0 = tam dogrusal, 1 = tam kubik. x*(1-e) + x^3*e.
+		#Uclarda YETKI KAYBI YOKTUR (1 girdisi her zaman 1 cikar),
+		#yalnizca merkez cevresi genisler; merkez egimi tam olarak 1-e.
+		#Uzun stroklu bir HOTAS'ta 0-0.2 yeterlidir: mekanik cozunurluk
+		#zaten var ve fazla egri ucagi ongorulemez yapar.
+		# Default: 0.15
+		# Range: 0.0 ~ 1.0
+		expo = 0.15
+		#Gamepad cubuklari icin AYRI olu bolge. Ayri olmasinin sebebi
+		#donanim: bir basparmak cubugunun merkez toleransi buyuk bir
+		#HOTAS cubuguna gore kat kat kotudur ve tek bir deger ikisini
+		#birden iyi surmez. Kullanicinin degerini gizlice yukseltmek
+		#yerine ayri bir ayar veriyoruz.
+		# Default: 0.15
+		# Range: 0.0 ~ 0.5
+		gamepadDeadzone = 0.15
+		#Gamepad icin ayri egri. Basparmak cubugunun stroku ~1 cm;
+		#dogrusal eslemede ince duzeltme fiziksel olarak mumkun degil,
+		#bu yuzden varsayilani HOTAS'tan yuksek.
+		# Default: 0.45
+		# Range: 0.0 ~ 1.0
+		gamepadExpo = 0.45
+
+	#Gaz kolu
+	[joystick.throttle]
+		#AUTO    : gercek joystick ise MUTLAK, gamepad ise ORANSAL
+		#RATE    : eksen, gazin ITME YONU sayilir (klavye gibi)
+		#ABSOLUTE: eksenin konumu dogrudan gaz yuzdesidir
+		#Gamepad tetikleri yayla geri doner; onlari mutlak saymak
+		#parmagi cekince motoru sondururdu - bu yuzden gamepad AUTO'da
+		#her zaman ORANSALDIR.
+		#Allowed Values: AUTO, RATE, ABSOLUTE
+		mode = "AUTO"
+		#Eksenin ham araligi: SIGNED (-1..1) ya da UNIT (0..1).
+		#Yanlis secim kolun yarisini olu birakir - /aerojoy ile kolu iki
+		#uca goturup ham degere bak.
+		#Allowed Values: SIGNED, UNIT
+		range = "SIGNED"
+		#Iki UCTAKI doyum bolgesi (merkez olu bolgesi degil - merkezi
+		#olmayan bir kolda merkez olu bolgesi anlamsiz bir duzluk
+		#yaratirdi). Yipranmis bir potansiyometre 0.03..0.97 okur ve
+		#doyum olmadan ne tam rolanti ne tam gaz verilebilir; rolantiye
+		#inememek, inise gecen bir ucakta gorunur bir arizadir.
+		# Default: 0.03
+		# Range: 0.0 ~ 0.4
+		endZone = 0.03
+		#Yumusak devralma. Acikken fiziksel kol, ucagin GERCEK gaz
+		#kolunun konumunu KESENE kadar komut vermez.
+		#Kapatirsan kumandayi alir almaz gaz, kolun bulundugu yere
+		#atlar - havada, rolantideki bir kolla kumanda almak motoru
+		#kesmek demektir.
+		pickup = true

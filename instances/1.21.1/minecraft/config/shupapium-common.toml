@@ -1,0 +1,6 @@
+#Maximum RPM of an AC?
+# Default: 7000
+# Range: > 1
+maxFireRate = 7000
+#Do the mod's barrels heat up?
+acHeat = false

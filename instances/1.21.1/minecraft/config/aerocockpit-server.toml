@@ -1,0 +1,86 @@
+#Oyun ayarlari: oyun icinden (Caps menusu > Ayarlar > Sunucu) yalniz OP ya da
+#tek oyunculu dunyanin sahibi degistirebilir.
+[gameplay]
+	#Mod yelkenlerinin kaldirma ve surukleme kuvveti (yuzde; 200 = iki kat).
+	# Default: 100
+	# Range: 10 ~ 500
+	sailForce = 100
+	#Yakit agirlik yapsin mi (tanklardaki yakit ucagi asagi ceker).
+	fuelWeight = true
+	#1000 mB yakitin kutlesi, bir blogun yuzdesi olarak (80 = 0.8 blok).
+	# Default: 80
+	# Range: 5 ~ 500
+	fuelDensity = 80
+	#Bosaltma valfi basina tik basina bosaltilan yakit (mB).
+	# Default: 50
+	# Range: 5 ~ 1000
+	fuelDumpRate = 50
+	#Gercekci suzulme: kokpitli ucaklarin yelkenleri kanat profili gibi calisir (kaldirma
+	#akisa dik, dusuk surukleme, ~10:1 suzulme, 14-20 derecede stall). Gemi/araba etkilenmez.
+	glideModel = true
+	#Motorlarin yakit tuketimi (yuzde; 200 = iki kat hizli biter, 50 = yarisi).
+	# Default: 100
+	# Range: 10 ~ 500
+	fuelUse = 100
+	#Kiyafetsiz G dayanimi (onda bir G; 45 = 4.5 G). Butun pilotlar icin ayni.
+	# Default: 45
+	# Range: 30 ~ 120
+	gTolerance = 45
+	#G altinda dayanma suresi (yuzde; 200 = iki kat uzun).
+	# Default: 100
+	# Range: 25 ~ 300
+	gEndurance = 100
+	#G etkileri: kararma, kizarma, bayilma.
+	gEffects = true
+	#Ses hizi gecilince sonic boom (patlama ve sarsinti).
+	sonicBoom = true
+	#Sonic boom hizi (m/s).
+	# Default: 100
+	# Range: 100 ~ 3000
+	boomSpeed = 100
+
+#Aviyonik veri yolu
+[avionics]
+	#Kokpit panelinin ucus verisini kac tickte bir yoklayacagi.
+	#Dusuk deger daha akici gosterge, daha cok ag trafigi demektir.
+	# Default: 2
+	# Range: 1 ~ 20
+	pollIntervalTicks = 2
+
+#Kumanda
+[controls]
+	#true: kokpit, ucagi govdeye dogrudan tork uygulayarak dondurur
+	#(fly-by-wire kisayolu). false (varsayilan): kokpit YALNIZCA
+	#redstone sinyali verir; donusu oyuncunun kurdugu kontrol
+	#yuzeyleri/itki yapar. Aciksa, kokpitin bulundugu her fizik
+	#objesi kumandayla doner - uzerinde durulan platform dahil.
+	directTorque = false
+	#Tornavida baglantilarinin en uzun mesafesi (blok). Asilinca baglanti kopar.
+	# Default: 64.0
+	# Range: 4.0 ~ 1024.0
+	linkMaxDistance = 64.0
+
+#Aerodinamik model
+[aero]
+	#Deniz seviyesi hava yogunlugu.
+	#TUM ucus modelinin olcegi budur. Buyutmek her seyi daha 'kalin'
+	#havada ucurur: stall hizi duser, kuvvetler buyur.
+	#Varsayilan 0.13, 200 kutleli / 60 m2 kanatli bir ucagin ~20 m/s'te
+	#stall'a girmesi ve Sable'in kendi yelken otoritesiyle ortusmesi
+	#icin kalibre edildi. Gercek dunya degeri (1.225) DEGILDIR ve
+	#oyle olmamalidir - Minecraft bloklarinin kutlesi cok dusuktur.
+	# Default: 0.13
+	# Range: 0.001 ~ 10.0
+	seaLevelDensity = 0.13
+	#Temiz kanadin maksimum kaldirma katsayisi.
+	#Stall hizini belirler: V_stall = kok(2W / (rho * S * clMax)).
+	#/aerocockpit trim raporundaki stall hizi bundan cikar.
+	# Default: 1.35
+	# Range: 0.3 ~ 3.0
+	clMax = 1.35
+	#Asilmayacak hiz (blok/sn).
+	#Aerodinamik kuvvete analitik ust sinir koyar; cozucunun
+	#patlamasini ve arazinin icinden gecilmesini onler.
+	# Default: 150.0
+	# Range: 20.0 ~ 1000.0
+	neverExceedSpeed = 150.0
