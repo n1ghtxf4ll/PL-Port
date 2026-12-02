@@ -5,6 +5,32 @@
     "versions": [
         {
             "recommended": false,
+            "releaseTime": "2026-12-01T13:01:32+00:00",
+            "requires": [
+                {
+                    "suggests": "3.4.3-mojang",
+                    "uid": "org.lwjgl3"
+                }
+            ],
+            "sha256": "5baa359d515b4573c042a1a0436072aa99ea692a989428093f97d8ce183181fc",
+            "type": "snapshot",
+            "version": "26.4-pre-3"
+        },
+        {
+            "recommended": false,
+            "releaseTime": "2026-11-27T10:00:38+00:00",
+            "requires": [
+                {
+                    "suggests": "3.4.3",
+                    "uid": "org.lwjgl3"
+                }
+            ],
+            "sha256": "55ba0e78598c37521357c58eda175b0c7385ba149870352ac65ac4ca0c69da55",
+            "type": "snapshot",
+            "version": "26.4-pre-2"
+        },
+        {
+            "recommended": false,
             "releaseTime": "2026-11-24T12:48:31+00:00",
             "requires": [
                 {
@@ -12,7 +38,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "232d8bad7ed0ea689e6ef3c1525f45c8885d4851ff89e18f8eeb9a333b9ec93b",
+            "sha256": "eefec7f5da71323f6293842b3774d24398a9ba3533eefb19b63bd11d6c57621e",
             "type": "snapshot",
             "version": "26.4-pre-1"
         },
@@ -25,7 +51,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "f7d71a0bf6479b735266643bc18d8b681580ac5ceac71c05bef99595871ca59b",
+            "sha256": "650bd45ef1fce614d34c6fe5dc6b5bc3806abcff29d5d8b5956b9079e414d6af",
             "type": "snapshot",
             "version": "26.4-snapshot-10"
         },
@@ -38,7 +64,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "16a8e636d3ec9dd7af9a5a88b5e37570435c8c9980b0b9d35437841e8362a96b",
+            "sha256": "b258a14e0bfbc15584cd243d243ffa9eaf5e1bd47c209e35d96347d8c7b84bc5",
             "type": "snapshot",
             "version": "26.4-snapshot-9"
         },
@@ -51,7 +77,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "135f7771568913f8fb2f37aa2ec052b6b22a9e26b91c7ddf8ffd574e0a53398c",
+            "sha256": "6376c6f47d26b52a960715f04093debfc80dfbcfabc9785fa613a123b0ea72bb",
             "type": "snapshot",
             "version": "26.4-snapshot-8"
         },
@@ -64,7 +90,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "925a38b2d2bb7b09c26772b27fbb2509d1123304f8798d8de4a1d013fbf3aa27",
+            "sha256": "701cf920a17603fb0ba1947ed5e528e014a4238259a26755a45c56d0a4f4603c",
             "type": "snapshot",
             "version": "26.4-snapshot-7"
         },
@@ -77,7 +103,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "900adffc049d4da183cb0d818cdfbaca071a86d6a889f703dfcfc6717cd629f3",
+            "sha256": "56c3cad9901f22762f661f810ea29a7e0f016992e031526aa0569197c6ba0298",
             "type": "snapshot",
             "version": "26.4-snapshot-6"
         },
@@ -90,7 +116,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "697cc3f7509572f450de1b24d42ff68c35472c2a49fbed40a03f9b51aa1a8fc8",
+            "sha256": "eb29acdf5275288d61ce36881297aa3dd6dc22421b79880326205dd76e529cc1",
             "type": "snapshot",
             "version": "26.4-snapshot-5"
         },
@@ -103,7 +129,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "14ba32a3a8ea84531383d9d1eeb2e982614de10521d9944b5c134ed051f1286c",
+            "sha256": "2dbbb1dba6a0155a78e0d2de5a9b7c70753641ab4dcb217f243b7e81263512f2",
             "type": "snapshot",
             "version": "26.4-snapshot-4"
         },
@@ -116,7 +142,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "f425a06cf4997a7f30a359bf9781f4dea277185578060b6bf53cdd5d0f779aba",
+            "sha256": "3d871cd875376d588aaf9492efbe8058a9eb35698abefb3146539598e86132b7",
             "type": "snapshot",
             "version": "26.4-snapshot-3"
         },
@@ -129,7 +155,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "aad30f3b211336e3e6e69b2a17f238ac3704cbcf42e7b5b75b2a141f38ce3d7d",
+            "sha256": "85b017fe3efc520f15c0b2ca85ed6559cc467d62a56addca73ff75c828ed96e6",
             "type": "snapshot",
             "version": "26.4-snapshot-2"
         },
@@ -142,7 +168,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "7e5ad483350db63bfa90a2d4c9a0ce4f046214472ad61d42a44c596faed98c8e",
+            "sha256": "923f747e737a3bc2ed7b9897f8199f8b332fba327201190497694f04257cf7ee",
             "type": "snapshot",
             "version": "26.4-snapshot-1"
         },
@@ -155,7 +181,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "4b7b03633706da68db53e89e03e5bbe3dccbb7ad8dcd51c592560bb4335f85af",
+            "sha256": "19309dcc4471f0743f60ce74491f9ab91e75e8ccfcc5e3aafe7eb20db2b5f95e",
             "type": "release",
             "version": "26.3"
         },
@@ -168,7 +194,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "26af52edd4442a0fffc181f93962d0ae3580ff6f1999fdde91f0c816b225a8ed",
+            "sha256": "595b4a508fd26dc84a7ff30ce622449aecae92e044ff0916c326a7caf876798c",
             "type": "snapshot",
             "version": "26.3-rc-3"
         },
@@ -181,7 +207,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "c4d39726c3984c8f8d716628e678017c8d13d361065294a98cfed9890d97df98",
+            "sha256": "f4f55351770ca2c16d289fc6a29c70c5d8d30cdec5cc6c7dc9e9a980716b9387",
             "type": "snapshot",
             "version": "26.3-rc-2"
         },
@@ -194,7 +220,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "3325399a2189b8f6ec4e80d7f0af515aa0cea565107f7cbe6e143cd9d92b0357",
+            "sha256": "e82d89c52d94f7e5598a50dd9ea732c7ecb31d76432683fd79925b53f0d58463",
             "type": "snapshot",
             "version": "26.3-rc-1"
         },
@@ -207,7 +233,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "dec24e8ab31a9dd895afaa648435c814f144907a1b097e91c761551ac7d456b0",
+            "sha256": "ebac338164334773f42077c4b7d223efa839810495a3f07ba2e8b367a0956520",
             "type": "snapshot",
             "version": "26.3-pre-3"
         },
@@ -220,7 +246,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "c86d9313d666275ffd237566fa52c202d6ea0fa8f0851a09aeae6245445dcd13",
+            "sha256": "fe6dc6382bf1f023b067473e53ec295d69cf2740f32029528d82f782355dc35c",
             "type": "snapshot",
             "version": "26.3-pre-2"
         },
@@ -233,7 +259,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "22e617781a6a26486591e2227db373dde5800712260a91ef210d7f823c7a1b29",
+            "sha256": "dc5ef169bc49f8c1c029b055ad2a4a5d6dbd0c2a6833abb5b0aaf6b3c1e36d92",
             "type": "snapshot",
             "version": "26.3-pre-1"
         },
@@ -246,7 +272,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "795aae33165fbc0ff7dfca8d060bdb50d48d5f837aa7741fc930acf06e0789d9",
+            "sha256": "49fea5ebb56133e88bceff019b3ef1d425a65fa9f84979f8b76da3546126da48",
             "type": "snapshot",
             "version": "26.3-snapshot-10"
         },
@@ -259,7 +285,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "b560d68a489a32a44c58ac97058def525203ecaa75c85c0c4ba24680080117a9",
+            "sha256": "44966f00094ab74d69bf098d26cbee23f6e4386e8d73edcda1c012b60b2ed3c5",
             "type": "snapshot",
             "version": "26.3-snapshot-9"
         },
@@ -272,7 +298,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "4315c4ef21807bbc32f4215c7d075fe437ca83f4233aba3ca0f2ab2366034fe2",
+            "sha256": "f4a58479388df4fd672babbe2e3536a915c48b2f7f942c0ba90e444010e7e972",
             "type": "snapshot",
             "version": "26.3-snapshot-8"
         },
@@ -285,7 +311,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "cc3c46ad4c8fa8d711e79d9a493c56c12d7c77457effde3ba57ba350fdc03844",
+            "sha256": "57c525b0b0a9262385a05d33b14760bfdc835e6a5eca1dc7dd99ccc4285ef514",
             "type": "snapshot",
             "version": "26.3-snapshot-7"
         },
@@ -298,7 +324,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "fd68fd39d226844ee80eb149b2babe905a312f6623fd512fc714f0bb6cb32aa6",
+            "sha256": "3a81fe51addad552de579ca4ec76e548374d4d714fea61dae0ecfd8d549e5089",
             "type": "snapshot",
             "version": "26.3-snapshot-6"
         },
@@ -311,7 +337,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "7b0b7a388351e1b67dec9173e5b991b84592069ce9f1befb1581f61449d4eb4d",
+            "sha256": "9b4ccd2be868902548f1973193b2ef43f571dd38b1805443391d12a79153a3fc",
             "type": "snapshot",
             "version": "26.3-snapshot-5"
         },
@@ -324,7 +350,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "b0c92078a235bef20349d19013ceb8651feab48c5329d3db4f8d82b64958f3fa",
+            "sha256": "412c8996b77c99d0d35cbeb14a113ee5dc80ba6a52c0e7055f011ae38f2af966",
             "type": "snapshot",
             "version": "26.3-snapshot-4"
         },
@@ -337,7 +363,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "2abdd4e734621f818e2cdc0191b26f36c30c20d526cfd909df4f33b35e0c8832",
+            "sha256": "96c964322b2f2840d1ab205a6e8e045697730693c787076fc51689a8d56e39df",
             "type": "snapshot",
             "version": "26.3-snapshot-3"
         },
@@ -350,7 +376,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "ea91fa3c6d58b6104acfc00c443a3423e4162779d0b51d700e8211c1b916cb25",
+            "sha256": "353c74c4cb593f3c0c264e995ab00f25380cefb9f6a32aa1a1e6f50ca3845037",
             "type": "snapshot",
             "version": "26.3-snapshot-2"
         },
@@ -363,7 +389,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "e0788a5aeb1fb654d8a1c2099fdcd0dee81cc1ab39079f2cd02ddd3ec2f28663",
+            "sha256": "bb1fe2338ab08052b7b18531de65e6fb9db31c0b6e41245d358eec4fd0dc4421",
             "type": "snapshot",
             "version": "26.3-snapshot-1"
         },
@@ -376,7 +402,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "2f5692b37953caff221e17be61afa89981d8fe6de658fab4d51a3d7247afee88",
+            "sha256": "51d63df97e5e7b2fb01f62b366d033bf2d641fe270479b5d9e129c8722ac744b",
             "type": "release",
             "version": "26.2"
         },
@@ -389,7 +415,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "868d47250643673784352be8a35ee6aad291ce38265305a89bc61df518b2417d",
+            "sha256": "8d2ae1332118aea4a8537d902aaad047c302679d79eefa04eb8d827efdca76dd",
             "type": "snapshot",
             "version": "26.2-rc-2"
         },
@@ -402,7 +428,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "33a3962dc35bd02985f0005e9af75e1a2ad912c03647eba521228cdae0cdd3ea",
+            "sha256": "33a9b79cdc98f150b48599713fea0c43e717d5700a9658c4eb4068720983db9d",
             "type": "snapshot",
             "version": "26.2-rc-1"
         },
@@ -415,7 +441,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "53e506497d618aa34d885b9b08fd016bc7065c6427fa2ba6908671b967e6e9ee",
+            "sha256": "0cffb8bce76950af291166cd17d3746634fc96b1f48fc5efb684f3be4bb11379",
             "type": "snapshot",
             "version": "26.2-pre-6"
         },
@@ -428,7 +454,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "0afbc0b3a7e0426f6044d7c7ed768fe42e4d69a0dd091c823ed9dde7b9806ebe",
+            "sha256": "9bb38ec63123b318596a06b2546d16fe927d282c7f2c749f2e675d370634be6c",
             "type": "snapshot",
             "version": "26.2-pre-5"
         },
@@ -441,7 +467,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "98811cde032c35beb7e242b74157f689c3dcf01073374d8a68d4edf64ef08f42",
+            "sha256": "c35b7f5d298ba26d3529aa1ace6db5622aeed44557b031a0ecf741fc74413022",
             "type": "snapshot",
             "version": "26.2-pre-4"
         },
@@ -454,7 +480,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "cc2b1625fcc67c5ca8b0948f067b2b4962b840f8e13e55e0d7adeebebf2f0a2e",
+            "sha256": "7bda1c34d49a09e6fea36f9c1bbe27494db1cdf8759e368c22ce80843205506b",
             "type": "snapshot",
             "version": "26.2-pre-3"
         },
@@ -467,7 +493,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "60abd4962c360f5254453de4e55614d092926391682610a8ca7ba380ccb5d229",
+            "sha256": "249ea061d66f98ebfd77784e7d1ae00a664afec1796aff1a9e5cf13c32ce2be5",
             "type": "snapshot",
             "version": "26.2-pre-2"
         },
@@ -480,7 +506,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "8ad30c9704f36dd1adac5cdb0508a25dce6c7db640f83a3592f32ee8405c94f4",
+            "sha256": "bb95773b4cad793686f0e2ce431450a794ba884a90b9c682f5e1fb6c449d718f",
             "type": "snapshot",
             "version": "26.2-pre-1"
         },
@@ -493,7 +519,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "18377c1e4762fe7d8805a76a0683d4b66ec7edfde3c12c8582897f260739b385",
+            "sha256": "a37cba25d065c8c1b3927e2e099cfcb8d1d055296bbfd9f5954dae32944e4eea",
             "type": "snapshot",
             "version": "26.2-snapshot-8"
         },
@@ -506,7 +532,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "c6ae80155b794635970e4d2fdafd88f9a1a7bfb7529290c91c47e4fd84fb3596",
+            "sha256": "d26718dd4e151a8f1f329b0dd298350204270037437d566618f5436891c4eef7",
             "type": "snapshot",
             "version": "26.2-snapshot-7"
         },
@@ -519,7 +545,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "3cb8697a779f3c68e323346b1f7d1cea7120216ea5fe92800daa5966a5beb7e3",
+            "sha256": "dd4900baa6710d44049df11c7b5120ccf90397afcf421f248297487fdb75db48",
             "type": "snapshot",
             "version": "26.2-snapshot-6"
         },
@@ -532,7 +558,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "8fe2dac43dfaeaf7175d6cbf2ef66c9ef1ebce9b57ea7cdace82197a2610ea4f",
+            "sha256": "734b13adcd2e3b566f5a1768a799c41138d56c3219232a3207542f6c145806c8",
             "type": "snapshot",
             "version": "26.2-snapshot-5"
         },
@@ -545,7 +571,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "d13d3a8e03081390b860957994aee8c52b4a6a11b5b4a63eb58bb3f4f0102619",
+            "sha256": "ab5b3aff6437f7c6a2220556beef283ec6d57f8dda133c3a71f3cab2a16c2694",
             "type": "snapshot",
             "version": "26.2-snapshot-4"
         },
@@ -558,7 +584,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "20f70266267dadad074e65945e7f6ef5e464c82d3b8e166bda7ab38c3bc051df",
+            "sha256": "4adab4f54c61d24740b5c5582a08ed47f09505e0873c329e5b50d011d7abce5a",
             "type": "snapshot",
             "version": "26.2-snapshot-3"
         },
@@ -571,7 +597,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "3b2656f42792c5aaa05290a46729a1a94eb80df3368ff715fe4b5402d57f60d8",
+            "sha256": "85b5fd0d00b03bec85c365778f12dce580b4827f79df4ff841d1325856e5b4fb",
             "type": "snapshot",
             "version": "26.2-snapshot-2"
         },
@@ -584,7 +610,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "fcf3fd288dd85a2949c1ae4a130dc63f982803f90f775ef4b04d1722c6deb913",
+            "sha256": "2c0cfd54312fc008af1d2a3f172ef8f6da73952d851ac93f07fc044344160410",
             "type": "release",
             "version": "26.1.2"
         },
@@ -597,7 +623,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "eaf61493ce698ecfd102ee430850895ce1f357b9359ba7d2a26820f93570a59c",
+            "sha256": "74bf7f1e431b30b39eac15e653a1ab5963476c4c83a3b40c8b8db80ec95a7ea2",
             "type": "snapshot",
             "version": "26.1.2-rc-1"
         },
@@ -610,7 +636,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "30f8e3cc3fa7e1daabdffbb1857217d36d465489a7550fc726cef943e6ca71d1",
+            "sha256": "eca0c70df10f71b55fcb9b0cdab888eecc4f2afd275c27790985968cedadbcb7",
             "type": "snapshot",
             "version": "26.2-snapshot-1"
         },
@@ -623,7 +649,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "b060b0de772fb266fdd134cb82c03a27b434c625af67bce40657027312338676",
+            "sha256": "324cc9439a381f8fcff7977b90ca16d766f0c9cff2e74cf8833662be03c905b5",
             "type": "snapshot",
             "version": "26w14a"
         },
@@ -636,7 +662,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "7b1322fcc66920b68b1133735c3cf1879d097408a42d850f76c9d37cd99dff7e",
+            "sha256": "8a47d49d96ab2fb9333e804986ff357e0abe324447f7ef76847fe3b9e4b1d310",
             "type": "release",
             "version": "26.1.1"
         },
@@ -649,7 +675,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "c584f77d1b1fe9806a4f493865248ba49c0e29778bf82675aa6a021c71bca58c",
+            "sha256": "76102c03f4812a944a26181cbfd7e8d10163f0dadb23d54354619bbcdd134365",
             "type": "snapshot",
             "version": "26.1.1-rc-1"
         },
@@ -662,7 +688,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "5afc962bdf61fc13f11d8472724d89de8b3eb75adf1e6c04196d3cb5c5109081",
+            "sha256": "ced5a0b6e795aeb202ca33155327ba6dc3aa09ae2595ae0b8db58b8b75ca1fdc",
             "type": "release",
             "version": "26.1"
         },
@@ -675,7 +701,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "a45c136e6efbda9ccf971be0195542725abe3f1063df0b61319624069ac2839d",
+            "sha256": "a592fea4592786a4cd3aef05450230e1bc755ba634bf9937c2b74cd417d49aa1",
             "type": "snapshot",
             "version": "26.1-rc-3"
         },
@@ -688,7 +714,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "09f3aa1f0ece6a4f137607e70e4bfad915b0ed6179050b53da1913c1fcc91856",
+            "sha256": "ea3efbd4eaacf249842327b954a677ea68e66652d52fb9136996634c21d43b4d",
             "type": "snapshot",
             "version": "26.1-rc-2"
         },
@@ -701,7 +727,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "972e2b03145b9df0e74763555971c03b07797305894d1a762fabdf381cc6e295",
+            "sha256": "44c980627f4122c7ed49b2cd4dfb08564be49ace22bd038e9a9718dc335b2121",
             "type": "snapshot",
             "version": "26.1-rc-1"
         },
@@ -714,7 +740,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "ec0567ccecd167985cb96c03322c6cf213692d2cc917823fbc57385f367beacf",
+            "sha256": "d25be17d834be6320b57ff8599ff221b441d02d7d4177dece2b3ce5221027424",
             "type": "snapshot",
             "version": "26.1-pre-3"
         },
@@ -727,7 +753,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "5aa1e91331c13ede38e9d1bd77a1de7a00d76720c9d937d5121596002bc5a1e8",
+            "sha256": "1fe699297321bc43dcfe1cf5db818f1445715742920857d30e03f5c0b53b4d7b",
             "type": "snapshot",
             "version": "26.1-pre-2"
         },
@@ -740,7 +766,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "3a652b46640c325b582689d7d5a08bb3e97ce5bc41ba9d9e64d4f037c922bcfe",
+            "sha256": "e08542b098563355e74deea4fb068ca14301d8f75748d01d50b33cb05dbac1f1",
             "type": "snapshot",
             "version": "26.1-pre-1"
         },
@@ -753,7 +779,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "bcec8eb0ada67f46c62f6ed8b6280dc68f3f3f9af3d01cc5cb425ab7d75ce871",
+            "sha256": "a1157f314730d52b1198ec1ab82c28c01fada8b1f3f30420d559d4c2e2b80d87",
             "type": "snapshot",
             "version": "26.1-snapshot-11"
         },
@@ -766,7 +792,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "380a520f0da04b7e512f270bd61fdbd981bbd1adb1b4503a1ae33c7a4c433fa4",
+            "sha256": "ebd3807129b1dab69aca378f2f6ed6bef1e5289fe0f4655d1a3ebfcbbaf43d1d",
             "type": "snapshot",
             "version": "26.1-snapshot-10"
         },
@@ -779,7 +805,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "3ad46141bf0707ea412dbd339b63b19b53517b10b282a03f845a142c4a4db8fe",
+            "sha256": "76e7ef24fa1c57ad618cedc545ac817e32ba7e66c00dee04add58d88660eb480",
             "type": "snapshot",
             "version": "26.1-snapshot-9"
         },
@@ -792,7 +818,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "2ae51583bb80dc4f5958cef65902b36f95a1566ff698dbefcfdf006713645d94",
+            "sha256": "38bae8242a0776a34bf53c3c27d2a95bcc0596192627fda6b00ae8e3051bb5e4",
             "type": "snapshot",
             "version": "26.1-snapshot-8"
         },
@@ -805,7 +831,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "363ab72c4bd6ecd5b26bc4d64e084f169ff943799167b1d84cd00cd4062fe0e8",
+            "sha256": "bf83f918a84544fa53dde710b9287ab1ac34e930be9f40728cb4179355fb9999",
             "type": "snapshot",
             "version": "26.1-snapshot-7"
         },
@@ -818,7 +844,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "7ef932c99a96850c5389f70f28aac7794f4523e2ff6da885511e03443b32e75b",
+            "sha256": "a63089b846a522b4d8b8d8ee8f66181ca2d29d6f69f960e174bdf1ce8f65f6e2",
             "type": "snapshot",
             "version": "26.1-snapshot-6"
         },
@@ -831,7 +857,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "be645eed8bb7ed47bd474457f8ef6c2dd6a4618bce8aee4b4ad0baa6f35aafd2",
+            "sha256": "3da7f6352186a91668a5adfcf7cf2783462f1e1832ee0606b43f74deb2048530",
             "type": "snapshot",
             "version": "26.1-snapshot-5"
         },
@@ -844,7 +870,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "91de1486ccba9d1547f3e3f8de72199c2eed63dce91ee5d01591152cd3538779",
+            "sha256": "40040652ca40058a9f7b6d14524037e3d0f5288af7cc90877b0a8639ed95a9b5",
             "type": "snapshot",
             "version": "26.1-snapshot-4"
         },
@@ -857,7 +883,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "ecb2b1abca059487d9b962ff984f786d12d7cfde4e2fa52ce914c06698687c27",
+            "sha256": "c75bcc605818f966adab6ca78d59a561794a27b60974427ecce15df31555676f",
             "type": "snapshot",
             "version": "26.1-snapshot-3"
         },
@@ -870,7 +896,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "f98a8e69db80b53272473ed598cd50cbe54f2f771c04ef8f6662f7bc9ddba6b1",
+            "sha256": "91f2e9cede4c47c9fc29204740d637d082794427ebdaae9bc4af3668d67da8a5",
             "type": "snapshot",
             "version": "26.1-snapshot-2"
         },
@@ -883,7 +909,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "2e65bcc9d5e6e45c5f16506063461eb5565e861c184e066f0ae2ad91e45f4f60",
+            "sha256": "63c99de23e68fe493700ce6746b7f1f0bb94e6ef6d94863968d00033e6026dc9",
             "type": "snapshot",
             "version": "26.1-snapshot-1"
         },
@@ -909,7 +935,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "f68b7db8f635775293f8d894d5e476f8a7a1de2e7c1ceb4c132592023a29ab25",
+            "sha256": "912c20a4e8bd9c013b18db958a20bace765dbc2574eb53f56028389bd9f2e05e",
             "type": "release",
             "version": "1.21.11"
         },
@@ -935,7 +961,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "522f500d18a07af31e222556f5ec92b6c8057c0122f90d93d2f4e4eb968e505c",
+            "sha256": "b62a8729b787a720b2f69fdca9e866df4f5bbdcfc80600dd61ff77f792d0c3bd",
             "type": "snapshot",
             "version": "1.21.11-rc3"
         },
@@ -961,7 +987,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "768da5fe2ea78738f58bdebeb3d91318eedbf25229bd2ac98c7070c067faedc9",
+            "sha256": "09d310ffcd1ce1f0b6810984d168d5ce4b51db71bb67b829f8a255b9dcb918e1",
             "type": "snapshot",
             "version": "1.21.11-rc2"
         },
@@ -987,7 +1013,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "616a70088c6ff570067a38aa35890fd27c98242c072a4add996d3a6a272f8e66",
+            "sha256": "f0d0f20dfca1989292e3762dd8f9df9c4c97e410e790b4b330fa140740ff6c1e",
             "type": "snapshot",
             "version": "1.21.11-rc1"
         },
@@ -1013,7 +1039,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "020d98caef708889f16fc8fe63497d31fe337992f8aa0c7b660729d1a2a40be5",
+            "sha256": "c96cb48c945509e3096e343e8d922be7283c01055827bcbc96002ca23eade03c",
             "type": "snapshot",
             "version": "1.21.11-pre5"
         },
@@ -1039,7 +1065,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "ce3e69ee4dbd643f22d624e1730f0d9bfa7fa38c60c052b9c2c3b1d1bc67133e",
+            "sha256": "e351b13ed400ce44b4479b5fd8621cbd85f1d477bdbd773ed9338d7a47a5bad3",
             "type": "snapshot",
             "version": "1.21.11-pre4"
         },
@@ -1065,7 +1091,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "83c773f939ff9920fdd29c36077cd6bf6b7b9b8ea5488f1cee61944b26c18573",
+            "sha256": "6b5820e3fc2038b0c22ec02060126cef40f4561714a0d881e82c93446655a792",
             "type": "snapshot",
             "version": "1.21.11-pre3"
         },
@@ -1091,7 +1117,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "8f221451a3fc3e560802f9e7c6367789ca6aeda31f10492275a4c8ee970c6654",
+            "sha256": "6bb2d2757cb9e05a85106cf099656c8e343495b8e4ee4d767bebd5c80223c4c1",
             "type": "snapshot",
             "version": "1.21.11-pre2"
         },
@@ -1117,7 +1143,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "ac31688ace79e11f1316b5a88dffc1452ed5e62e81a817bc6ff5ca50698015c8",
+            "sha256": "4c620e3ba439c46572be4cfa82b55502b949421de1a1c3a7ea717ffae0466cfa",
             "type": "snapshot",
             "version": "1.21.11-pre1"
         },
@@ -1143,7 +1169,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "a85e7e630e7fdfa44be6fcad32b15c3955a11c134e9deae0108f74db3e006a78",
+            "sha256": "3b837730eb108b6a943e2b34bfc859121359d6236e1b1196c3faad2927a0d55e",
             "type": "snapshot",
             "version": "25w46a"
         },
@@ -1169,7 +1195,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "dd5a1eb7b944f1247b0757c4bd4933406296197874136e0cdf8650d78876ba75",
+            "sha256": "b9e457d9f515811b762d4f39475614332dd774a418fc7040d975c783278faa56",
             "type": "snapshot",
             "version": "25w45a"
         },
@@ -1182,7 +1208,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "ac477e120b73ed71333c9e0fa83f0a0acbf1436dcbf4f28ece5d4032d34e7967",
+            "sha256": "3ddbbaca108a4d4927f496c4c82719937627363cfa52d7a631f174de4be77b54",
             "type": "snapshot",
             "version": "25w44a"
         },
@@ -1195,7 +1221,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "c9e0fd053f7dc7d23052b0f523797c10d0856758999a47675bdd85c42c943726",
+            "sha256": "94d17e26cd00136fc66cfd15ae78680dad5ce65ac665c41b2d05aa1596b44c5e",
             "type": "snapshot",
             "version": "25w43a"
         },
@@ -1208,7 +1234,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "c3823d06821821ac770a878484b4d7748fa953e5dc777d92882d6532e8770a91",
+            "sha256": "354a0d1f5c666bbebbb6ae312a76f174835cbd8775e5347e8d53610149b7b682",
             "type": "snapshot",
             "version": "25w42a"
         },
@@ -1221,7 +1247,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "f501cc0ee03833ae850875c3bbc222a296ff8d50d4892e08d8ee04445790690c",
+            "sha256": "29a00a21d0d2311f1eced0cfae75e45a148548802b7cc499ff5cc7989233d832",
             "type": "snapshot",
             "version": "25w41a"
         },
@@ -1234,7 +1260,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "4102ef9c1e8c520166cfe2da4d491cd8e542d33b5154c72f29c6c9385d05fd71",
+            "sha256": "5119eb0b0003518cf84a84ce3c92f311db2169858317212338c2112a95f7a997",
             "type": "release",
             "version": "1.21.10"
         },
@@ -1247,7 +1273,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "3ab8d2601403e0a0b9e788e5d7923d814ca27a570368a9b8aa12ba001251c896",
+            "sha256": "4a4314d84c6a0104f7fa7e5f2ab47792ce38643a2c3dcf85821dc4531468f6f8",
             "type": "snapshot",
             "version": "1.21.10-rc1"
         },
@@ -1260,7 +1286,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "93e0a58bbc060730c01bd4d50c5aedc8521f56873e18c20d166453160dcf69a9",
+            "sha256": "db27cc9171102e12f1a5ff10f3d6d9c9965fb3fd222ae7138a010e6b2fd3b87f",
             "type": "release",
             "version": "1.21.9"
         },
@@ -1273,7 +1299,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "1773f321c0a0c4805def9ac0994bf863dc8d7b87cb7a9a4765fe82fae81032c0",
+            "sha256": "51c24c28170bc2db398ec5e424ff5f050b3c5584398ce76b59d98c3b122a22e6",
             "type": "snapshot",
             "version": "1.21.9-rc1"
         },
@@ -1286,7 +1312,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "d3a9bf4292e82f8126bd60e92ed4b5657ff7e9660f4ac956ca918a043f69a2f5",
+            "sha256": "90384cae167c4c60b7bc5f66143be94088d3e5a31eee0432a344903920545275",
             "type": "snapshot",
             "version": "1.21.9-pre4"
         },
@@ -1299,7 +1325,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "cc6a34c61482025f65eb5b354e1564e2ae2fcaeb5bac2b744bd6c7d4d895a981",
+            "sha256": "89a563990ba7d8a72e5603654ac53f5fa33f11557f9df5ba6f8453161ca1f163",
             "type": "snapshot",
             "version": "1.21.9-pre3"
         },
@@ -1312,7 +1338,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "eae1cd4ec37d2baec277173459a64e23ae90425f4a174b57c7f92acbca8bc114",
+            "sha256": "b2d12d5be368a60c8bcfd53f9fa9ed0eb3855d63d383971197b6e6a10ea64bb1",
             "type": "snapshot",
             "version": "1.21.9-pre2"
         },
@@ -1325,7 +1351,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "9e8fc1c1c770f43c1bb06ccf7d3db59978c817eaf6410c4cf726d9f0e73319d9",
+            "sha256": "868fee8576c447df10e1b0d6097af6cf2d0d264e9409243cf8458e5656d0daa6",
             "type": "snapshot",
             "version": "1.21.9-pre1"
         },
@@ -1338,7 +1364,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "2e45fd92e31831f963b9e5624c8a4e655d63b9164725aa8a5f9c7ed7aab65015",
+            "sha256": "927e250d5f3e4967f50e262ac8b1ede7cd5d9abf40799ca69212246a1389b096",
             "type": "snapshot",
             "version": "25w37a"
         },
@@ -1351,7 +1377,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "20cb1ce2cc070c00bde214a1f3759a312bec8eaecb66ea690b08cb05ce6d7181",
+            "sha256": "3fa9bf6558afce18819185420b9d8c556ee5cd79b2c37c6c4ddde95f7bd53ed9",
             "type": "snapshot",
             "version": "25w36b"
         },
@@ -1364,7 +1390,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "de03a465f1cc3e638e4a588664412d506e670d7a9cfa8050622b7b2477f3b8ae",
+            "sha256": "072871eea7baceafd2052d044ac73f938a58be2db72b12b5e545d7853b05bf2b",
             "type": "snapshot",
             "version": "25w36a"
         },
@@ -1377,7 +1403,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "08c5bb34da2bc231682b115bb85bc7caa5bee5c893e657bacf0901db04572b6b",
+            "sha256": "bf56902b5e0f393cd53400c905c16ce4072d26e306ece29e52959f11ace188fe",
             "type": "snapshot",
             "version": "25w35a"
         },
@@ -1390,7 +1416,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "d5a59547237c664718e19a872cf867daf8053b04d743494af2b28db728efa3b2",
+            "sha256": "cca5bef25a236233d9cb334577644e0f9795199957411cf7f4fbd6028a71e87e",
             "type": "snapshot",
             "version": "25w34b"
         },
@@ -1403,7 +1429,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "8d3a9eca4861c88f3f919a20c761e56412df7e6a84dab9c3cb563cf1e6e9b8d8",
+            "sha256": "a022b8be2571e8db4551c67d08038c069e3d7f3a9cde62234875d318d618a2b4",
             "type": "snapshot",
             "version": "25w34a"
         },
@@ -1416,7 +1442,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "b1b57783427a419b58bdf94af841013966136c0872e6a61756410e0e548370b3",
+            "sha256": "7829e77bcd71c4c613ad46326ffd509633d026f799ec909295fecc351853d097",
             "type": "snapshot",
             "version": "25w33a"
         },
@@ -1429,7 +1455,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "66a28d5689d749a5126652cda495000aacaaf22993fc62cba50646b5940e3efb",
+            "sha256": "8fde9b8037d4bde8ffcb9128fa239b3fdd7e1f983519eddb62a15a78b86907cf",
             "type": "snapshot",
             "version": "25w32a"
         },
@@ -1442,7 +1468,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "dcfec6fbb60d5d9867c230540493fde7ffae5778d550783a2c0430cffaf1a1a1",
+            "sha256": "3154dbd40702a664b6a4ca99bc58b3c5b7d5a33a7f44e3cad5f569d505dbc299",
             "type": "snapshot",
             "version": "25w31a"
         },
@@ -1455,7 +1481,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "e4276b5ee280ddf29ce21c0bf1683719032acaed2b7efa38de3dfcd5e80307fb",
+            "sha256": "aa0bb333b3a708c0bdc58cb38531a517a3f3e39a36df3dd21da3c86737a1a1ae",
             "type": "release",
             "version": "1.21.8"
         },
@@ -1468,7 +1494,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "dec1c489fe85306497a2497a3182b3a23423794794497ba6626d0e448eded5c1",
+            "sha256": "79e8321f8d5149370d103f6018f13320742309b7fe69a7771382f833ed9ed6c3",
             "type": "snapshot",
             "version": "1.21.8-rc1"
         },
@@ -1481,7 +1507,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "2e6b9ebaafa85f14434fd32f006276eec40941b9a1a16ec4a207fa09eff1803e",
+            "sha256": "bb772724dfdc09618a176978fe386cf02eccdd701b4fbf74541ec65f78e7badb",
             "type": "release",
             "version": "1.21.7"
         },
@@ -1494,7 +1520,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "bf8b910add9ff10a1b26d0898b1cc7caee5610351d65c1fbfac4b99bde11e8cc",
+            "sha256": "4c14be3d7a414bdf39221fea03b16ab8f014afc142e6261ff98c2d9eb15f140c",
             "type": "snapshot",
             "version": "1.21.7-rc2"
         },
@@ -1507,7 +1533,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "8591a242bd988e4e52539804e6b96eef571c1e7db97ddd0bc87b0cc33f3659f6",
+            "sha256": "4a80900e13b9d9c191e3fec53abb9028ade42df1232dbbae9f7480b17f18c037",
             "type": "snapshot",
             "version": "1.21.7-rc1"
         },
@@ -1520,7 +1546,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "65ddc1e8d7a85a2db58ac4eb70389361c71f5c42440c161a519ca4ce30dde96b",
+            "sha256": "2c7becbb6aac10b3a402886297f311865aed7c073868dcb38b685cbec1f7c69c",
             "type": "release",
             "version": "1.21.6"
         },
@@ -1533,7 +1559,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "c3d81d8fb769106cd315d80114baa4dc4591f473be06eed8a1749c89628774d0",
+            "sha256": "f3679ff68e0e164a6797c47791cdef285f616bebe5d100280af665d0c45467fe",
             "type": "snapshot",
             "version": "1.21.6-rc1"
         },
@@ -1546,7 +1572,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "31e60bfb25ab2f4f460eddfe0ac8ffe345d660b94bc6332ac680782a400d1db8",
+            "sha256": "b730f50ce56f1dd6827681dd416e1bf740bb025fb603a237eb880c4b01b5eda9",
             "type": "snapshot",
             "version": "1.21.6-pre4"
         },
@@ -1559,7 +1585,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "54c56e456d52a3b9da848ca045a461f2b7dd51fbe118e50069d4883f62cb2af5",
+            "sha256": "bc139522cf8b9d49e068b728523e950b9555198c96d8183c4ef126aea713df06",
             "type": "snapshot",
             "version": "1.21.6-pre3"
         },
@@ -1572,7 +1598,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "02addc4c23b7aa84a1b7335b8da86c1523bacdb4106141636400e0f0a144e995",
+            "sha256": "e05384205cabe636f54d5b85cfa310d508efb66a481b75037a88f3e28fc7be51",
             "type": "snapshot",
             "version": "1.21.6-pre2"
         },
@@ -1585,7 +1611,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "d10b96b3051d34d165c18e78cc69895935a3d637838905ccd4b7514e873369bf",
+            "sha256": "35c8c5bcc311a8105a880c5159d35f71909b17b759eb23ab19859025a16602f0",
             "type": "snapshot",
             "version": "1.21.6-pre1"
         },
@@ -1598,7 +1624,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "a6e7e6ae886a0be69f8af5391c1be7f71e5795b2f8b85c5ffe721c1438380b78",
+            "sha256": "93421a53ea5dcbff7b5357ce1351dc0d56ef9ad9ef66431686270d8b51a2cb6d",
             "type": "snapshot",
             "version": "25w21a"
         },
@@ -1611,7 +1637,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "04bda36b0b5e42a9ec44be1a9c2b755fd185d6d447d9c21fb51073782505db38",
+            "sha256": "efc0463c8ec311088e2e0cb222f33d022ce25913f2749348d677941d24d35bfa",
             "type": "snapshot",
             "version": "25w20a"
         },
@@ -1624,7 +1650,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "9e9e982e6a31c012e6259b16630dacc3e21837d8babc95437e4e5ca0c6dd97b2",
+            "sha256": "7d2fd547ae9b6d54ea05cd2c1e74c2995a30a09e7521269e1200ec661d7187cc",
             "type": "snapshot",
             "version": "25w19a"
         },
@@ -1637,7 +1663,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "dedcfffa90e348aefeb12edb03e1355b518f16897318cfee628b542b7c6d9df7",
+            "sha256": "cbd5709b6c893c29cca5b19a3058e2febed64ac0b609aefeff25f9cfd0d131c7",
             "type": "snapshot",
             "version": "25w18a"
         },
@@ -1650,7 +1676,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "b9201c0cfff832eff90d39c00ed5b5573a333852877f29515b6b191fddea1e33",
+            "sha256": "6ab9fce6105b6697f9141b2366b737035abb21fa2ea708a2dff0804c7c02858a",
             "type": "snapshot",
             "version": "25w17a"
         },
@@ -1663,7 +1689,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "276fc3069ef3a3f1024631d36bdbc46202f42dbf2a7fd6aff41d1772a878742a",
+            "sha256": "a6a802aeda365c8d3590c57405e6670459e62a0318107c967227f28cdd0e88ae",
             "type": "snapshot",
             "version": "25w16a"
         },
@@ -1676,7 +1702,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "e8458045087dc7187a254590ef722764ccf3f7dcaf0b5126ae761816a7324e5e",
+            "sha256": "7745de8019c2f30edf076c630d42e7b3ef4084762eacc1c55bc97c4e8815c2d5",
             "type": "snapshot",
             "version": "25w15a"
         },
@@ -1689,7 +1715,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "cbe1b28a73178ac40d8e136d1329f630dda292231f2ab119692450496d8689b1",
+            "sha256": "744a18ecea6a780e6dcfa99a0a9142255964a42a8c193d3cb46805f15a7cb19a",
             "type": "snapshot",
             "version": "25w14craftmine"
         },
@@ -1702,7 +1728,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "74a1d43711f0fe76cb051591e19bd598ab42d714f040e58aee3d92e1c7edf809",
+            "sha256": "00e6c71d83f02657d16a16d5ed16cc692b81334c8a6d3f39a8f63c717df8b82a",
             "type": "release",
             "version": "1.21.5"
         },
@@ -1715,7 +1741,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "1a6f7a568ad47beecd33f45164e0d6223faf2f7b0186485753571679a26bd0b7",
+            "sha256": "37f9f5147228cac956edc7007f3d4c972ba4f1b05ab626caae82fad5ee2614c0",
             "type": "snapshot",
             "version": "1.21.5-rc2"
         },
@@ -1728,7 +1754,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "9fb622303620b53d3add4dfa180a67dc6ff11cf1141a849979ecd4ce8bba34d2",
+            "sha256": "316d843f503f8a94f059517b3e3547bd19a01e45f6eedff2d5cb8029195f8e43",
             "type": "snapshot",
             "version": "1.21.5-rc1"
         },
@@ -1741,7 +1767,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "0e53f1e0007746e43e693a0a0e69701328c859c1eaf5c898ca50d90684fce768",
+            "sha256": "83db963178474b53b6336fe37720c0030b553ef566e87d1a683b75286fe1fd08",
             "type": "snapshot",
             "version": "1.21.5-pre3"
         },
@@ -1754,7 +1780,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "6a16e1ceffb7edbd49b7003923994ae8f828da369776b530d1a490cba09c4521",
+            "sha256": "532f67d0c975608d73700e342f03d63dfaf6a7937aad426d1eac9a9e555e8455",
             "type": "snapshot",
             "version": "1.21.5-pre2"
         },
@@ -1767,7 +1793,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "0d51df58a78c2d4547cc14207520ffa8ab16cd0075322d5d230b98accd23473c",
+            "sha256": "8f8711ec4b68139f6ecd4b0277f3cb023006d8e964af40efb1976b747f841f9c",
             "type": "snapshot",
             "version": "1.21.5-pre1"
         },
@@ -1780,7 +1806,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "ab8232aed9de5fc6810126804a0c1923e38e671c0a50c086c5251da786df9e0b",
+            "sha256": "11838893a58deb4e57d28f19dcaac99df0f8bab86c82a1b350eefd8904cecf12",
             "type": "snapshot",
             "version": "25w10a"
         },
@@ -1793,7 +1819,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "da680abe5a42184cc3e3403b957952440a15ee83eeb5a2727aeaf8e1b6c52719",
+            "sha256": "1324a156eac89e5569c5d1eb37fdccd6f725468cbf39abd065f814e6961f58b9",
             "type": "snapshot",
             "version": "25w09b"
         },
@@ -1806,7 +1832,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "631c0e16d8adf69f5fb1adabf8ffbf711f934931f449d6f2f866110cdaed50e0",
+            "sha256": "be431b56d6b6b886773dae4ed5d27941863e1603340f69b6b490ace1c9a70a85",
             "type": "snapshot",
             "version": "25w09a"
         },
@@ -1819,7 +1845,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "56ee1cdd2d34b5a07a66619cd593b8982e773d9df4b8c135df22cf800e238cd3",
+            "sha256": "863d9350aad9abc66d05957c9a794f677360716c819215def46d192f61160cbf",
             "type": "snapshot",
             "version": "25w08a"
         },
@@ -1832,7 +1858,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "d20cf35e6c977ee14063ff86fd1470a1474be1f5d06af679c03d09cea0cd22fb",
+            "sha256": "7c945768d2137c15fb9cea44b7b8a1b7740923878a6fdd8062bc2b26afd5e210",
             "type": "snapshot",
             "version": "25w07a"
         },
@@ -1845,7 +1871,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "4da89102b6cfe05cbaf9baf1510c3594f0f71a4edad3b3bb2b77267c2a6e0c90",
+            "sha256": "98fe8da4001a6ec3a20c6e692fd555b205084d2d02577f76c86a37b111c4f4af",
             "type": "snapshot",
             "version": "25w06a"
         },
@@ -1858,7 +1884,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "342e4f73847173f4732da08f5424146ad5ec7642485418be26ff7af0a8aa4ae7",
+            "sha256": "77d937ca83da11c0a091ff5263265b8c87e1d94501fc10db66b7889cd93b239d",
             "type": "snapshot",
             "version": "25w05a"
         },
@@ -1871,7 +1897,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "4735229d7ef1398b528c787ddf31f01bd62c6cbe3c82a27256cc0103426630d7",
+            "sha256": "a1afb8ea6bbd740cf9b87d9b7cddf54216b5597f60a93f4a9da0696843db403a",
             "type": "snapshot",
             "version": "25w04a"
         },
@@ -1884,7 +1910,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "f74cfecc37510633195e8d036bee214890d60ea6a4d810c895f6271da4a709ee",
+            "sha256": "c6ae1c664145efb2b1796f3f1a32e03832bfa99c31b10f106508d501ed648c90",
             "type": "snapshot",
             "version": "25w03a"
         },
@@ -1897,7 +1923,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "2256f59f64d859185ccc839c825e5835e28f4885d7e6dbe391e4c310bedb7143",
+            "sha256": "6069d5cd9011df49ce9e4436bbf439d51c4e59343f6cbe2e1f08f0321a15560f",
             "type": "snapshot",
             "version": "25w02a"
         },
@@ -1910,7 +1936,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "e1497afcba818c1c0936432ea61d8f2a8c85e50fe136bff405161d540be293a6",
+            "sha256": "09ca8fd5e1d2b992d765e8ebc6a49ef453e31fe243b1c43ea30c1c3b350a991a",
             "type": "release",
             "version": "1.21.4"
         },
@@ -1923,7 +1949,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "77f14149a2c4a2c71ec445f8dd06e05f73b9a2f910813159ff2d262adf6dcb0f",
+            "sha256": "5172df2405f806aa9f237d393aa20eff3ac465b261f27035b22bfd8307c4f3c7",
             "type": "snapshot",
             "version": "1.21.4-rc3"
         },
@@ -1936,7 +1962,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "2764c308e812b92ee068281ca624a4c8938c50c0af6dddd14a6526bca219fd99",
+            "sha256": "683a45812649d54288c2e7f92af8286be8aa4edd54cce56e8e9a08e25a7efa74",
             "type": "snapshot",
             "version": "1.21.4-rc2"
         },
@@ -1949,7 +1975,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "9c0750443ac72dc568e9a7bcb305db26a554fe19ee9e331f97acbfa70bba1920",
+            "sha256": "ceba89105d7ee024bb46070a0e867a01e069945d4c04e2241a3d9568e6fb931e",
             "type": "snapshot",
             "version": "1.21.4-rc1"
         },
@@ -1962,7 +1988,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "10c6290101e753a9da1154170750923ce86e84d04410df24c2ae369ae93f0268",
+            "sha256": "082f2cf4000e9b0add6ce14c02fd4d8d562c88b8782f0fcc46e414138a634707",
             "type": "snapshot",
             "version": "1.21.4-pre3"
         },
@@ -1975,7 +2001,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "3bd2f68b638aea9dd4cdf414fc4e8b0c9b7fb64e9167a3114b545ed990febad1",
+            "sha256": "01717bff3c5d22ee9c4c2b179c4adfe1c8e303230585c2895ce47391ad8b290a",
             "type": "snapshot",
             "version": "1.21.4-pre2"
         },
@@ -1988,7 +2014,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "091301ce50c69f3ed6f28328928197a00ebc333169da0fec86101ff6ec423e75",
+            "sha256": "6ca0dfc84b5e107a41cda5e027ca7e5dc9d3ec33f0137c54c0f42cb945da28ca",
             "type": "snapshot",
             "version": "1.21.4-pre1"
         },
@@ -2001,7 +2027,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "47761a85a667bdfbc8005b0c9cd9443c7902ba72ff524a7fd8e001e8a8b0deaf",
+            "sha256": "2b93f9fe9c805cce11e112c5bf82a28b0ab7f136556d15ac634cc4d25c5717da",
             "type": "snapshot",
             "version": "24w46a"
         },
@@ -2014,7 +2040,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "4164c8e7f6748fd1eabd464698de12b156366ae77079a6627de043711879476e",
+            "sha256": "7f83c673efa9cf41b261ab77b9dc97a8ce1402f097304c3c47055a4e4dfc7366",
             "type": "snapshot",
             "version": "24w45a"
         },
@@ -2027,7 +2053,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "cb85b3ded1ad7a37cad4a60d83d455869ab88898708de049add2dfe98a5e6470",
+            "sha256": "15ba3a0534a3be1da2eded841daf03771034c38146c31703e839aa6a3e188ee5",
             "type": "snapshot",
             "version": "24w44a"
         },
@@ -2040,7 +2066,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "0668a190d0af8e91de7973eff994107694b570b673cf1f6ecae779c952769b17",
+            "sha256": "62e392dc355a7c6e9bae9107dc43fab9c5a68fe185daa006eb3db26491e55581",
             "type": "release",
             "version": "1.21.3"
         },
@@ -2053,7 +2079,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "c1dd9c82651f34b3451ba9fea49a04204ab4d57c7b6165a0625c98c72f6062ad",
+            "sha256": "77ee3c206878a14f8bc55847db2cc687130d8f84c1bc0365de3fd4c3bcb4d9e0",
             "type": "release",
             "version": "1.21.2"
         },
@@ -2066,7 +2092,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "e7aac230a09cbbf5dc258a251a00b3089ee8287640a5b087206ffe30787a7e62",
+            "sha256": "62f2187bf8b724fa3d493ee10cdd04c50db46f1096103edcda19629f8e5120dc",
             "type": "snapshot",
             "version": "1.21.2-rc2"
         },
@@ -2079,7 +2105,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "d75f48c3331bdb89356903dd02b445dd029511ccef74592eb914066831313883",
+            "sha256": "375bbfc48ab17261d2fa15af6308077fd8f116cd899390569be06394e9ba4643",
             "type": "snapshot",
             "version": "1.21.2-rc1"
         },
@@ -2092,7 +2118,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "558e0453681cb28ae0a0079f6a66f8dca4b14286bc8ed2b09bf1759e75dd0e84",
+            "sha256": "ba850586de99957a77926498a94e2de1e53c1d59e32ebcfd9354e2c7f2aa0e92",
             "type": "snapshot",
             "version": "1.21.2-pre5"
         },
@@ -2105,7 +2131,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "cec45f1798e2e16b7772fe6385ab0036d148f39ecfa33bc7de6317d818a9418d",
+            "sha256": "85d763736f9eb58d949291a6daf565d5906defbc92f3410e25d9a50b8a8fb92f",
             "type": "snapshot",
             "version": "1.21.2-pre4"
         },
@@ -2118,7 +2144,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "3a3feea486b3e9d85bbf0445486787cbe46fe2049f4703e9790f2d52f99940c6",
+            "sha256": "7058989a68f9fb76c2495f4c7bd408f0c1563efe9a611756719e29c7c151b79f",
             "type": "snapshot",
             "version": "1.21.2-pre3"
         },
@@ -2131,7 +2157,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "4a1ad3b66dfcf4fc26cf9c6278a4cdc035195bc5df1b1c3a7a3ecf7bead3c271",
+            "sha256": "43436e1e4794302985d5c1309a088ac1cfa09ccdf8d32c9a438d4e676a317738",
             "type": "snapshot",
             "version": "1.21.2-pre2"
         },
@@ -2144,7 +2170,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "ebaf900bd5422aed55737fd056fb693b0428cd55e0bfe0b3e0f481861a287443",
+            "sha256": "c37bcc8e1b6a953d7eb928c39245f05c0d02af1384329da5db16b9b9bf1cd5ea",
             "type": "snapshot",
             "version": "1.21.2-pre1"
         },
@@ -2157,7 +2183,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "b90203a369a44bb0fac56c1c84624548d15516a7a5d52c016114b85b548d5f6f",
+            "sha256": "8af9e97b931b7055fbea42b81a23aa82fbb092385e3438aa779b4618a416797b",
             "type": "snapshot",
             "version": "24w40a"
         },
@@ -2170,7 +2196,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "58e49cf52189506a5b1f1e17d07a87f50d301c1c73a7d454ce6870313d7c988a",
+            "sha256": "560f9ab39e18268ade4cbf0504fa3344037cbd9a421061e73cc8197c738623b8",
             "type": "snapshot",
             "version": "24w39a"
         },
@@ -2183,7 +2209,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "5b47ba59342554d34b943cd136d4a530b05c0b919275dd12c30204dfa515d3aa",
+            "sha256": "ddc56ad0e70817ed646023a92efb9bf73ab5da1edee06e0c3b8adf7534a20a7e",
             "type": "snapshot",
             "version": "24w38a"
         },
@@ -2196,7 +2222,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "c2a727f3943ae96adcc67512282e3c05cf07afb0fc091493f9ebe4ec5bfb56bd",
+            "sha256": "e62520fc6d551529918a91cc4ac169a51a64a9d34fa297d1dc06bd158f2819c0",
             "type": "snapshot",
             "version": "24w37a"
         },
@@ -2209,7 +2235,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "3ee73449e64d23df2477a2623ba719602063645b26ff3b9d977eaff0bb654b6d",
+            "sha256": "529145159922eee275b075c5b74197cd9ba18f144fb85c3fdf423f0d60e6808e",
             "type": "snapshot",
             "version": "24w36a"
         },
@@ -2222,7 +2248,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "981e3f5cab795e423ec94a6e9552ac04bdad33a7ea96d5e0ee8645facc028409",
+            "sha256": "118606fc8e22e72a8ac9074f4d2f81c00221d221a8106e88e9d84ea2f1a0f3e0",
             "type": "snapshot",
             "version": "24w35a"
         },
@@ -2235,7 +2261,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "0c2b7091a173293cb61609802be7301640b6ae4d0fc5d520e87517d296ffa872",
+            "sha256": "59fe1bb1d0df5010687929a976fe45830617316f7e3dad327f9f1b19abe52c4b",
             "type": "snapshot",
             "version": "24w34a"
         },
@@ -2248,7 +2274,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "a65a374850dacd6341f47d49bbc77206b5908a799a427101a52ae795556bdf0d",
+            "sha256": "7c16c1b52e566e70129e0dfb8498ac11a55a1cfe22aab7b4cbe10c7a0eb1a766",
             "type": "snapshot",
             "version": "24w33a"
         },
@@ -2261,7 +2287,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "efe1d269d71bcb7cc8c9a19caf2ee42a96245a57ec6a66b84db04f8a3b9dd23f",
+            "sha256": "ce69a59f993e396f92f461dd31b0d3d7c8125f63d4927558bdc3759fba43a639",
             "type": "release",
             "version": "1.21.1"
         },
@@ -2274,7 +2300,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "b9b91a2553fd4eda07d43c2495ee6c905f92ce3c29707e1678fcf67d6d66c7f9",
+            "sha256": "005a96689d9ef32a15eba473751b8824fd1f60a0d297d0cbc5d59969d1d9c552",
             "type": "snapshot",
             "version": "1.21.1-rc1"
         },
@@ -2287,7 +2313,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "6b3ceeb182ec5a0e30b9941d432ef08ae940c34914403a3edd28ff9bfa36fe03",
+            "sha256": "f0083447b009196897c3605698198c7fb532f82d6b3b7c60ef9a4333e5ee7cd6",
             "type": "release",
             "version": "1.21"
         },
@@ -2300,7 +2326,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "c9418f54a65185696b8d64e56b52bdbb6a17590038a54999577733fab2466097",
+            "sha256": "49f723e44689d2ca2180c2baaa5db62f0d06dd71de49abd30380e18fe978c6ce",
             "type": "snapshot",
             "version": "1.21-rc1"
         },
@@ -2313,7 +2339,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "4fa39d02b586c87d68344b295285c845fa5aad140ea9c9b7a6708b7bd887c3c2",
+            "sha256": "903282609712c5cc6432233a6b0a129662c3819f8b24e2d6d714a59751c6fe2a",
             "type": "snapshot",
             "version": "1.21-pre4"
         },
@@ -2326,7 +2352,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "5805011d0460e89b8d4b499d7947bce70f93f4a1f3dbd706741d89bec56743a4",
+            "sha256": "a6ce53c1907565e4672130b5189d81fdc9997b8257de466ad1db570f6f593e95",
             "type": "snapshot",
             "version": "1.21-pre3"
         },
@@ -2339,7 +2365,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "b743695dea583a6122ea18e4c75230b92d133d93b5593e1ed413efefe70c186c",
+            "sha256": "a87d853cd184937dcadd7a1d8ea3178392655f9341deebd33332e72521a7584c",
             "type": "snapshot",
             "version": "1.21-pre2"
         },
@@ -2352,7 +2378,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "b8e0ca1ce64359afdec115b19fd90a1c25f0c584ecf32d09a966e6cc31d72f16",
+            "sha256": "cdc08fab99ae6ab4208e315e7838361a65768577dbf8be25fe083544d0e8e2d6",
             "type": "snapshot",
             "version": "1.21-pre1"
         },
@@ -2365,7 +2391,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "f60ff1e111eea9191be8e39cb520e1e4d55691c5a79c5cab724d80c60291285f",
+            "sha256": "430308207b8040713ebc92e215fc3ae8e1696a40b501f7b62dc0840202e86e51",
             "type": "snapshot",
             "version": "24w21b"
         },
@@ -2378,7 +2404,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "44991ff5ccc4ca48b80eab2fd11db2570b16a48a04bc0e645aa855686a18cbf8",
+            "sha256": "55e78ed229e695dc7223d2b9235ddf511fcb5e510cc565227a312e6885069671",
             "type": "snapshot",
             "version": "24w21a"
         },
@@ -2391,7 +2417,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "987d506cde030b4bb0ca7f8885e1451b0032819af8c2655f8938ca2b1b1be636",
+            "sha256": "73aac217a1c178ff572ce307d7fe73c0472d4182b04a5b18052a91142f8499a1",
             "type": "snapshot",
             "version": "24w20a"
         },
@@ -2404,7 +2430,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "179d92f0744aebcf1c6b1307272bfe888cd7da08f2420c06fb0ceb34d36b3240",
+            "sha256": "d2e308f971a3cbe0bb9742d0b499c7f619917e77f1e924b74ef327b47c258c72",
             "type": "snapshot",
             "version": "24w19b"
         },
@@ -2417,7 +2443,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "0d8591bf0657f07cbfb37078cbd882bed0f4c09813084d1ca1b294441fdfbe6b",
+            "sha256": "8afd02bdf0e79dfbc8ee43851fe6d75b3d1de2259d10527c5d28f6a8c6e4831d",
             "type": "snapshot",
             "version": "24w19a"
         },
@@ -2430,7 +2456,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "42b61a68f90059d4f0caebd20be709c756360b28822c3d80866bb2bb03085fee",
+            "sha256": "62665a365cbbca86600065e9d9b3a28723fd647ee2eb1324f5170cf91d49ba2a",
             "type": "snapshot",
             "version": "24w18a"
         },
@@ -2443,7 +2469,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "095069253f8a30694fad578d119358f94fb0d9fdb1e7b50589956e2a73d29931",
+            "sha256": "6ff37ea2bb046c4bf334cb3272531287bbcae3eccf0d4c5551cf0d378c5650b3",
             "type": "release",
             "version": "1.20.6"
         },
@@ -2456,7 +2482,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "89cc36bf10e235861c6b813ae30de4d605015fda94b97514865566b4e7ef71eb",
+            "sha256": "d4935c0c94943c20797c7fc4efea3987383451082cdcd40d25bdcd248a648e8e",
             "type": "snapshot",
             "version": "1.20.6-rc1"
         },
@@ -2469,7 +2495,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "1de937c04a7342565191d8a17284a82808f42f2bfa8865f855b98c03f889c185",
+            "sha256": "b4d7ba1e04a62d903e1ea20049db5ef05ebddfe30d2b379af9ce2e28fdea43f0",
             "type": "release",
             "version": "1.20.5"
         },
@@ -2482,7 +2508,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "1781e23eed8e0a67aed5e0737dbc6feb00be6878825d6a6f073c898ce0fbc8d9",
+            "sha256": "df474449060a0860385434057a005d946598f50848f6cf6b48b7bc5ec76381d6",
             "type": "snapshot",
             "version": "1.20.5-rc3"
         },
@@ -2495,7 +2521,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "38538a076a44150fd8eba9a833539ca43d6735c508e211172e8ec9b5a93f1082",
+            "sha256": "2581f55f2793b76f2b683f79a903088241f16de076d58c2c34e9e6be2766497f",
             "type": "snapshot",
             "version": "1.20.5-rc2"
         },
@@ -2508,7 +2534,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "262aded76a57fc585f61713999872e96e12fa93dd55c0cc5854ef3c14511d616",
+            "sha256": "3ba65466e7a118cd82689b2ef22f83409c73d124fbc93b2b019e36e880d45964",
             "type": "snapshot",
             "version": "1.20.5-rc1"
         },
@@ -2521,7 +2547,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "196b07f89241853adf743be2084ec80182d533346cebb1366853710960974fc2",
+            "sha256": "a7f41b58c13c8101341b6e392f3628ad9d340c0283c64f543269f26fe032592b",
             "type": "snapshot",
             "version": "1.20.5-pre4"
         },
@@ -2534,7 +2560,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "eacc231033c9f8250744523de17da0e4dd771a76e62e915e11aec30fe9e960fe",
+            "sha256": "3b7a6403f20d45d33e1704780c52f9407e7858a00e859adc89c6958a99a10334",
             "type": "snapshot",
             "version": "1.20.5-pre3"
         },
@@ -2547,7 +2573,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "f2a66731a73cb26bdd50eddb6f4ae50bf5760bba8183dd590920279fbf0b35ab",
+            "sha256": "4db5179b6f87719e6cb0daec7abd243cfc0c0e36a526c2d089f84751dbcaa50a",
             "type": "snapshot",
             "version": "1.20.5-pre2"
         },
@@ -2560,7 +2586,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "6a7ec9291e11dc1bc3e272eb5df23eee8987937d4092e40184a20727518ccfdb",
+            "sha256": "dacec2adbd3ad025c98b1525593e441b84885f0fde2129bfe22013e328c630d8",
             "type": "snapshot",
             "version": "1.20.5-pre1"
         },
@@ -2573,7 +2599,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "8867a3e9c94441c2971b110181c0b8262388fc8e855a73d573bcce3dcfa66a2b",
+            "sha256": "01ed9fd349dcf258c7ad7a9d63f4a94320de10a23b6a1fee512756ceb251fb9a",
             "type": "snapshot",
             "version": "24w14a"
         },
@@ -2586,7 +2612,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "a227bb1f3134f288747d7be93da39cb4c0542496bfe02b5e22d1f5bf77bcdc90",
+            "sha256": "e84ef352abc43eb5743282fae716dfd5a5c216bc680547977156c268236974d9",
             "type": "snapshot",
             "version": "24w14potato"
         },
@@ -2599,7 +2625,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "7def9fe3eb2404f5848989de7ba2ef77952ec0842821152d670178a521d036ce",
+            "sha256": "8893df76493c2bba8fb2ce9515aec8d22db71005eed9b98a1a29a0b1fc281645",
             "type": "snapshot",
             "version": "24w13a"
         },
@@ -2612,7 +2638,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "e953356f3bd631c037ed5169660f4c218e627bb255105d366dde505572d4c9cd",
+            "sha256": "ca913f0bb5d4d604c5ed42fe75ed7ca2eb7e0e9e345a89ec4cf61508be7bfa77",
             "type": "snapshot",
             "version": "24w12a"
         },
@@ -2625,7 +2651,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "aa3b5e0ce2e5563076d24042d8ca4e119a4c6e1fd0dfb41346c26096d52318e4",
+            "sha256": "db486aa82e40700d18cd4e0767d781ab9544b4434497c9a8f1739550a0a0be5d",
             "type": "snapshot",
             "version": "24w11a"
         },
@@ -2638,7 +2664,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "0fc9aa28349fc690575322e1e1a0830d1b9e180df01f5b6593c602abbd56b77a",
+            "sha256": "d064093f1076f53c11ce97d460c7e3c48b8dddebb9a5edece7fd2af0eab5879e",
             "type": "snapshot",
             "version": "24w10a"
         },
@@ -2651,7 +2677,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "5be3fb24b2f24bc89b880cd4418fe9bf69c1a9d2172fcef896ebe1253d73c72a",
+            "sha256": "82085bb526463b6adc05cfb3b71853d63fd80a6f18214d585968c046fd6ac9ae",
             "type": "snapshot",
             "version": "24w09a"
         },
@@ -2664,7 +2690,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "b61ead391866ca80ac836c1c9e35d8f5e6c9edd0bbf88d4ed2fc535ad7a4ccac",
+            "sha256": "75c6d0dd24d163bdbd51a56e67e9dde57228d168f0dbf7dad018634e890e63f3",
             "type": "snapshot",
             "version": "24w07a"
         },
@@ -2677,7 +2703,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "aaa9f16e7b58dee218f664acf70f3ad72337045448fe20598b85b57965dce0e4",
+            "sha256": "4210812e07bb81e260b2bd8c454dad19ca76d8eadafac76532551c007afeca0f",
             "type": "snapshot",
             "version": "24w06a"
         },
@@ -2690,7 +2716,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "e63fab65914288db1b6fa353a5c1d3e917098282999ea70a578ba7accf42a30e",
+            "sha256": "ffd5c42af3c1c53d0306f410ac413a405db3143c495d082d7dfca14c1b11e771",
             "type": "snapshot",
             "version": "24w05b"
         },
@@ -2703,7 +2729,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "758cf45d0870bc9eec12a2b5b0f7cad3357623322407efbfdeee2fb1e0749897",
+            "sha256": "bcf14b91ceaf9ca2cc3ac258ca34e8718e8a54f513fd1b4dfede45e6392633d2",
             "type": "snapshot",
             "version": "24w05a"
         },
@@ -2716,7 +2742,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "595bd493c629baa75eaa2ed192de19062fcea71b70500eb7c38630e85ff3480d",
+            "sha256": "d7586e9185967bff016b133bf292c9a798a5280380733d217f32bb2b75bbbe18",
             "type": "snapshot",
             "version": "24w04a"
         },
@@ -2729,7 +2755,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "366be9f216e627a31ab4ca77ce6db567d3a6ba715d1182f1478a7c741c1c2357",
+            "sha256": "c7a878526dd9bb0a94f3c7f5fa1582a394e6a4524b3e3c4f107bf3809460d618",
             "type": "snapshot",
             "version": "24w03b"
         },
@@ -2742,7 +2768,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "121c31b8f87c3db34890ec2000dcdd131f41b6c9dfd9a66f34f926067690bc9c",
+            "sha256": "fb63a07bc778b21a3d476f1ba8876b4c4f8c4b281faee7d3bcd118ab3b13ac15",
             "type": "snapshot",
             "version": "24w03a"
         },
@@ -2755,7 +2781,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "349013ef1a6ec68249bb5db49769c8e678504d695fd05f4107f7db795ab606e4",
+            "sha256": "e93a5e7ae980e0a0d065dbf633b450ef87e00b2ac497fbbabfc2731b8915079c",
             "type": "snapshot",
             "version": "23w51b"
         },
@@ -2768,7 +2794,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "2071d0d485fe586468d6fbdb2508c387db0d625d2c26e80cf8a4cdaf5a46c810",
+            "sha256": "4b609ea42120fa7e1762c67430aeca68dfc42a121967606b77f7ff739bd4732b",
             "type": "snapshot",
             "version": "23w51a"
         },
@@ -2781,7 +2807,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "88e58060959937dd5dfc10c239569edb1b50b1fab7dc4e0e1cb0a9ce025a21d7",
+            "sha256": "a2ffe3fd830b7d61b09639c23ade347d75ca8e8d424dbf2c1cc1f1df7bc10c75",
             "type": "release",
             "version": "1.20.4"
         },
@@ -2794,7 +2820,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "0f1307c836d34f9103a63d82aa406148e25a5181f95bb7be05078e9348e7b5a0",
+            "sha256": "8f2ce607ddd478e49477d7e31510d5c0231bd811706b37bd6437c191f654cac9",
             "type": "snapshot",
             "version": "1.20.4-rc1"
         },
@@ -2807,7 +2833,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "ea3661f9d1c2adbb7cd84e7ef061e823c208d5652de8ce7bf7374db2b8a3a34d",
+            "sha256": "d15bdca620e4c29925160a1f0788f5abe0e6104e1c50d3117adf2d3f6ae980e4",
             "type": "release",
             "version": "1.20.3"
         },
@@ -2820,7 +2846,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "fe8486f0021e35c6b81869d7ce5251cc6ca4575af00b87e3f5b58303a0e3bc84",
+            "sha256": "ee564b025abe52075dc5b8253fd78d00d86d377c69249f72050b41ef4015b431",
             "type": "snapshot",
             "version": "1.20.3-rc1"
         },
@@ -2833,7 +2859,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "7b5c9e5a8270a70960ddcc2790a8567e91dc3991269bf5069fb50225ba68b15e",
+            "sha256": "2dc8c78e2e74c60fd5b3aac3bad56ea27b73ffd2b64ca4491221dc912e6d0898",
             "type": "snapshot",
             "version": "1.20.3-pre4"
         },
@@ -2846,7 +2872,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "20c96fd8d4fbe287680e10794f4b4a8e3c2bdd526249b44561ba816a719e5c57",
+            "sha256": "76b2af7daf8198682690678e7d55516a5206bc157715d50d316d2b0110a92c45",
             "type": "snapshot",
             "version": "1.20.3-pre3"
         },
@@ -2859,7 +2885,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "30c400e8637f1a456e58cd2a032d25f9efba596188c524a0780fdfc5d3a9c75c",
+            "sha256": "022c9346edd9e14f1f2d4c78488d65e2efc409abe095cef025a8425a7bd2a49a",
             "type": "snapshot",
             "version": "1.20.3-pre2"
         },
@@ -2872,7 +2898,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "d6c0f81a96d9d5f43970c89d88eb5526c011cd7fb7538ad8fddf6748b21927cf",
+            "sha256": "fb61856c4a34cb8bb89dc99bbec95e83069b31155e712b301e177f3a2b7cd0c0",
             "type": "snapshot",
             "version": "1.20.3-pre1"
         },
@@ -2885,7 +2911,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "ec166bd0a581f62ad37d3880f9a59d1bd3f4ac43495cc414a09683e88516ebed",
+            "sha256": "4273f5e8011cd36f9b1801436afd91ed2abfdcb92bda6dde9efc71c16cd6c80c",
             "type": "snapshot",
             "version": "23w46a"
         },
@@ -2898,7 +2924,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "7030a3c98fac34a784828bad7b20bd0eb61da957cc244aeea98c9a8684993467",
+            "sha256": "653d974dfd3b81d92a16412036da46aa9c320a791502c6b96916c439b1c3d6b0",
             "type": "snapshot",
             "version": "23w45a"
         },
@@ -2911,7 +2937,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "146b967b1d631ee36db732055d1f600c9a2ba947ba979855d340b15b14247335",
+            "sha256": "7b25c9cd48a8d68d6ceccab29c1974ce191740dc5b3008e7f1d52d4940384129",
             "type": "snapshot",
             "version": "23w44a"
         },
@@ -2924,7 +2950,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "76ed38e553bce244e8f224a9b90157ef28675da057391f38bd6d7f0f8c22704e",
+            "sha256": "8e68bd31c5f7db1e0cb710c4d0744297cf0b53da81dbfbe7d573cb4b094827eb",
             "type": "snapshot",
             "version": "23w43b"
         },
@@ -2937,7 +2963,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "17b6e242e98625836a8665c67ba416dc16ba62566e97dad0ccc1c2b4912752ee",
+            "sha256": "bfdb4b2d040a3f638513e39c9d7dd3f2b158ac2d330cafdc28c3e19e5b83071b",
             "type": "snapshot",
             "version": "23w43a"
         },
@@ -2950,7 +2976,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "d041d510fd9a0ec91c8d99f68fc88859636776533a9c57be0207fb9c1ca2cb36",
+            "sha256": "1f465ee73f7ce7025772bbb23453852f12e16863576a25b2400e569713443478",
             "type": "snapshot",
             "version": "23w42a"
         },
@@ -2963,7 +2989,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "7cc8a69f280be514ee43f2ada073495ec5342f4c94aef509c2934bc98a67f817",
+            "sha256": "b455803924f09eba19868d51f891fea9eea83e4a111eee3bcc65221eac78c4fe",
             "type": "snapshot",
             "version": "23w41a"
         },
@@ -2976,7 +3002,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "d32dc45b2e6b629b0b421e9eaf71626b4d8dc297de7d65b5a71a47a16c082b05",
+            "sha256": "6b3ebd00ff25236151d86b8bb4101ee0fff72cc383f1e2b7f93a071ac54e9bbd",
             "type": "snapshot",
             "version": "23w40a"
         },
@@ -2989,7 +3015,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "a52be3b8830bcfc664f38ac4181ea258504d346eeed30c0e991f1ec7aff0b50b",
+            "sha256": "69488a33fa34e01637e4fbbdcf4319eaccdb92ddd5b36bc55bd787854963ffe3",
             "type": "release",
             "version": "1.20.2"
         },
@@ -3002,7 +3028,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "ea3733ca90d0c492769dba27f2f4801565ee0db9831f01f70db9a0937c996ce4",
+            "sha256": "14bbe489143e7b25925d06e3004b2a584edf6bb8c9dd70bb8afac98edcf6edfb",
             "type": "snapshot",
             "version": "1.20.2-rc2"
         },
@@ -3015,7 +3041,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "c424064b76f9e429ce0bc260b656f863e4adcdf3cbace34c3cdd415202362d3d",
+            "sha256": "dd3c38dfb2f783221bebf317dfd58d23894115f95082c893f552af30082f0a74",
             "type": "snapshot",
             "version": "1.20.2-rc1"
         },
@@ -3028,7 +3054,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "37b00ae21749d1d0d761363aae9fd68de0eb9461ced9011b90bbc53e2c0ae11d",
+            "sha256": "b9613d7f4e9899e714bc40667de7749e217ec3b98943b0dd128d783be3d00a4d",
             "type": "snapshot",
             "version": "1.20.2-pre4"
         },
@@ -3041,7 +3067,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "ef86989c584e47050821179e96cc4869299e79493cd254aab456bf0dafb57f2f",
+            "sha256": "56f6fe98695649078c6b526c8a7b56b89f307d69e9be48a77488824542e537dd",
             "type": "snapshot",
             "version": "1.20.2-pre3"
         },
@@ -3054,7 +3080,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "e34510c60336bacc9ce9d0c641e510f4e104f53c5d5c132a521b2f39509cbca9",
+            "sha256": "ac6dd2aa0fc12dddedbbb399b5d1ec65f328555c720aee1adbb9a2e680ce263b",
             "type": "snapshot",
             "version": "1.20.2-pre2"
         },
@@ -3067,7 +3093,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "c9059039952f12a0bd697e91c6493d7573d58760104eaa26de36e1600ace5780",
+            "sha256": "4b6e2a03a55ae209e4077a122cca02248988c43b73be92a0b458f92f03b6f31f",
             "type": "snapshot",
             "version": "1.20.2-pre1"
         },
@@ -3080,7 +3106,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "7b4e9f3b4a0f11f5b178d94aac1e5c74aafe72e9bf8b8917d31165925f2a471f",
+            "sha256": "2a259f79539b3d5edef17b826f852039d683a9c29ef1f8c2489eb50c8847ad80",
             "type": "snapshot",
             "version": "23w35a"
         },
@@ -3093,7 +3119,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "e832702004dea9e784acec018d32e85e93e911e989c3dfb11a12629c9f2aef69",
+            "sha256": "caba6e7b7d3567f5cc4487efb6910f293bbb6f7e71fcf1285d96938bdcd1b72f",
             "type": "snapshot",
             "version": "23w33a"
         },
@@ -3106,7 +3132,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "cb900216fb33ef24474e373157b21b4997ea979b5f0087c4db70d5848a2221d3",
+            "sha256": "63cfa242bd59e5bb0d2f730450db507f0e3666addd48d06fc72d5a05c8d4c2d2",
             "type": "snapshot",
             "version": "23w32a"
         },
@@ -3119,7 +3145,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "2b0db642a9cae479571f2a9fb7efc3d7ee652426cdbb510a278eb2f7fa0b1f29",
+            "sha256": "52b125dc3c67ccf6bd3a8d59cc1fb46c1ba3adeb83a60fbf7374b097a69198b3",
             "type": "snapshot",
             "version": "23w31a"
         },
@@ -3132,7 +3158,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "b1cc0d25ac8492ea4a8a30833bea62276228ee0f20ba8cd3f390e1236e4e450c",
+            "sha256": "5554a0c124b3737e812e89b961dab95e68d770147a9f2b5b447683c1d96190eb",
             "type": "release",
             "version": "1.20.1"
         },
@@ -3145,7 +3171,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "8c5fa8f7ad8ad73022687d9e524f42439d55755c2feced8daa5a3dfdc2ab7854",
+            "sha256": "6df94085a861d5e580f793552d3c9781665b9e8b4c67edffa5b1e0aa6ccd71e1",
             "type": "snapshot",
             "version": "1.20.1-rc1"
         },
@@ -3158,7 +3184,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "6438e51d31714b438d831916ab40c96ae5445ad9557278a6000bf74f986773b0",
+            "sha256": "fb818081f4b4137d6b40ec22c7b1d86e8143328856973fac0f8bf87bce769e0e",
             "type": "release",
             "version": "1.20"
         },
@@ -3171,7 +3197,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "440b99c21083f76e4926b30fa3a24cb164dba7018bd9d7f738b94f32430ab278",
+            "sha256": "d65904f27e12da45fe8ac96aed1d6c1191aeb4bfbbfcc358076ec3eff6d0817b",
             "type": "snapshot",
             "version": "1.20-rc1"
         },
@@ -3184,7 +3210,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "8c9ab3e42d1893400066e2bfe8f89f39a71a43196278538c5eb30ddae85be56a",
+            "sha256": "8201b25336962d10eca61fe1aaed6387e525b2fbdb5dfc35e8fe7f90654def7c",
             "type": "snapshot",
             "version": "1.20-pre7"
         },
@@ -3197,7 +3223,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "c220a0ae9276093e660be8c5134a9b34e5a4eab4bce747ec1e322bb3da9cde64",
+            "sha256": "428fed5a4c8aeb600ad2817d1fc62ac8d2cc7acc575678f3e9eea11baa5b82e4",
             "type": "snapshot",
             "version": "1.20-pre6"
         },
@@ -3210,7 +3236,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "9e36c58be8771d326af0eb138f084b34cee8c5db39a13adc95529b2808b4d7d6",
+            "sha256": "d00c0496851033936e03934a59b9ad21928b95cb96cc5349c7e814ce1fdb1a1f",
             "type": "snapshot",
             "version": "1.20-pre5"
         },
@@ -3223,7 +3249,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "80f74a0ee6510da81b5970306faaed825d5aa92340f20bf42b8e52b14a4a5bad",
+            "sha256": "c23c948713348c1cce3df486bda5c96c99b339d719e50aa6ddca0d1c2d49b963",
             "type": "snapshot",
             "version": "1.20-pre4"
         },
@@ -3236,7 +3262,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "e46bb41dfc0d1452158488add5fa3e6c2d8e53fff3e931816d256c3323ee1870",
+            "sha256": "804bb8a81b705b842d25132e417f3c211e331aeb8dd103053a3fd9c7834cf954",
             "type": "snapshot",
             "version": "1.20-pre3"
         },
@@ -3249,7 +3275,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "d51eb99a3b42cba6e529798901c63d3ca728d48114e1630016141e38add8d680",
+            "sha256": "6f032eb0d4886114d1056912ba7055c40a03448decd804c500f59d53e361c5e7",
             "type": "snapshot",
             "version": "1.20-pre2"
         },
@@ -3262,7 +3288,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "59c854f8e40ac78329ee7e7ef818b3ab19b53ba75469d2fd80867bf96cf1e7a2",
+            "sha256": "c43be3dd658939db842c7ce32854df26ffd36ae58caa0948cb62a06aa020ebbe",
             "type": "snapshot",
             "version": "1.20-pre1"
         },
@@ -3275,7 +3301,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "47f7fbccd044cf4b3636c1bb3618919eb7854525f75966993a31bcac30e97326",
+            "sha256": "69617dd168022685042cec78a7c692e2d57d4572952aa0438f930dbee46185d1",
             "type": "snapshot",
             "version": "23w18a"
         },
@@ -3288,7 +3314,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "727525790c02ae5c8a4a767c1f50e7e5557ad50e5330ec6b4b7b003bdf5f0507",
+            "sha256": "e1045b30c6e04a26fe562651552bfb55bc8a4212d39079b672c49dc85d9a01cf",
             "type": "snapshot",
             "version": "23w17a"
         },
@@ -3301,7 +3327,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "ad30d39d9eaa3a5f0587137bd5aec582818101b316c38d846e13d3edbec1d0f5",
+            "sha256": "02099ebdb448661e8d33a0375f5790091ce4a25e582f2fe269d900814ac1f0a0",
             "type": "snapshot",
             "version": "23w16a"
         },
@@ -3314,7 +3340,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "3edb3ab214cface57c15c9fc86b0dd94de3efbf5533b7acaf907da8281be57ee",
+            "sha256": "77e5cbe80d02301206d3e1588a3c6936bd6e8bd88f742fded4d638bfd382341d",
             "type": "snapshot",
             "version": "23w14a"
         },
@@ -3327,7 +3353,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "f46e1cf410daeec5a4c90c5708ad8c90b839241266c3b743badbfbc25e22b49c",
+            "sha256": "8ecb0191c2a7e5bf6c62aab7db43f9b3907daa2ae3aa81a318edce954e6ae480",
             "type": "snapshot",
             "version": "23w13a_or_b"
         },
@@ -3340,7 +3366,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "50794028566819e4fd43e7c37a9cc0531c25cf71aa856bcc1d628c16a56fa490",
+            "sha256": "28f5296bb10313f680d7d0ca89e9808e82db1fd420d19a095ece907d9642e923",
             "type": "snapshot",
             "version": "23w13a"
         },
@@ -3353,7 +3379,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "00c1635f01c703cd34d198ba4bd4d1c7e7249423117256e6d63231b30aa8f1d4",
+            "sha256": "0af44b0e2c0f0fd57b0593242ae1b6f28ddb011e31d3584c50cfe9387027bb0a",
             "type": "snapshot",
             "version": "23w12a"
         },
@@ -3366,7 +3392,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "2964a1168799f04b1b974ab2407a2e78a20e07a54aa94f650d137c9a795d61d7",
+            "sha256": "da2c908357d0a15ea5a6a835744e9c27f5f5207a1a2eaabeccca91926b768b68",
             "type": "release",
             "version": "1.19.4"
         },
@@ -3379,7 +3405,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "3a01d64fe1c6a8a376e01ff1ac6ad77d2faed680ea63d5df7ce8be16ff7edb2a",
+            "sha256": "fbaa2b2234b71f930b4f0d3050e8bc9e657e20a67340c4c2798d014743ae5816",
             "type": "snapshot",
             "version": "1.19.4-rc3"
         },
@@ -3392,7 +3418,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "5a5843e6f604fa327942679941a53119a4637a80c9c8ca90391a497e80f16284",
+            "sha256": "7ab9aedd5a4903157227b1c9d8588fd69388b755bda33fa205b092442b5d52a4",
             "type": "snapshot",
             "version": "1.19.4-rc2"
         },
@@ -3405,7 +3431,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "0cea69784b4a00301435a3dc5c56a4e2e76631356ee6b0fcc29359026f759727",
+            "sha256": "5fd3cf5ece52dcbc8297bc197aca69b649874e68e002478b8863d5127d48801d",
             "type": "snapshot",
             "version": "1.19.4-rc1"
         },
@@ -3418,7 +3444,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "8977ea8862e240c44368eef47aa5ab74a77c8d2c1a9832183e05de581947a724",
+            "sha256": "a7692764a64db5af92fa7f70ded6881113db03f6ca067decd25863e7a35301f3",
             "type": "snapshot",
             "version": "1.19.4-pre4"
         },
@@ -3431,7 +3457,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "dd833a396a30ed3869956d007aca7d3632820897de2a7084be1374fe2ab7107e",
+            "sha256": "62f4666643b400b08a6cff2c9185fd3d01b62d62f1b1868b22791488a351ffe9",
             "type": "snapshot",
             "version": "1.19.4-pre3"
         },
@@ -3444,7 +3470,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "0673a58cd1d192ea0dc84c959ae386fc0c965dce2944b28e0a15960de0840410",
+            "sha256": "a8fe86d81410b2514ddc4960129faf1782b3446f18839e61c3986bdce6806c87",
             "type": "snapshot",
             "version": "1.19.4-pre2"
         },
@@ -3457,7 +3483,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "7881329d2d2da95af6be0296345545fee32d7f43692c783c02d33337a0ee0e39",
+            "sha256": "817a676c95e856ffb1ffc70469e2ba7746ab0531cec5085344a4b01e9a079efe",
             "type": "snapshot",
             "version": "1.19.4-pre1"
         },
@@ -3470,7 +3496,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "5b340d8323c184de3c2a3afab7bd43c865edfc315496a8f82b9296f15c990330",
+            "sha256": "af59dcad0e99ad1e9da09062cf7266298b7fcc591e1f0bbaee86ba20cbb764a9",
             "type": "snapshot",
             "version": "23w07a"
         },
@@ -3483,7 +3509,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "b3c8870968e81dd0cfa13c840c12eac5a8810df389ae89083d94104760e54e80",
+            "sha256": "0497775d766ee04920a0e4efffd346d2292ffb9bad55acc0a02415dec56d6457",
             "type": "snapshot",
             "version": "23w06a"
         },
@@ -3496,7 +3522,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "a5f31cb10110232e384228270d7cb381ce0b507ebabe2bceffc8b34002b37131",
+            "sha256": "d62b1f847d836b4f615d6d91ab6114564439feedba32e6235fc7f73182100bbe",
             "type": "snapshot",
             "version": "23w05a"
         },
@@ -3509,7 +3535,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "2494cc903fa446a6ced230a86528fb29d9437c6a88409cf618ec070bf699b44f",
+            "sha256": "657bcad614bf25aa9787bbdedf406de29fd3da3e54e401d8e1bc7f7d7d32cf4a",
             "type": "snapshot",
             "version": "23w04a"
         },
@@ -3522,7 +3548,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "94f753bd64063317449001b9cafd761e5b832a9b3e6c1450cefe057bb1cd6fb0",
+            "sha256": "e705799b696865c9b04c27bf412f4d0d3dc50b2a65442e12f1fd9e97f7cde7a2",
             "type": "snapshot",
             "version": "23w03a"
         },
@@ -3535,7 +3561,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "45da35674aec1e348bc01e8ecbba3accf104fcd8d0fbf4a753c3823194a73572",
+            "sha256": "b521d9b9a880e368c8c7b6fda6517bd0ab3bec013abc32bfbac860a1bad61b16",
             "type": "release",
             "version": "1.19.3"
         },
@@ -3548,7 +3574,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "293ff3df1ef04d1fe876aa9ae0565ca2d35c3d84e7d7651f03bcb73df3fee829",
+            "sha256": "86fd1eeb2c50ff2c3a176f8db50de59dd2c2898ac619d53776d0f21e382a45b7",
             "type": "snapshot",
             "version": "1.19.3-rc3"
         },
@@ -3561,7 +3587,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "4d70de8aa077692639f14d1b2c95f2d62f55596a851a25d24ced444d730f54f1",
+            "sha256": "752c470a95f53cf85c656b044ed7fb69b470af15fb4ea4fc0ef9f83b3ea688e5",
             "type": "snapshot",
             "version": "1.19.3-rc2"
         },
@@ -3574,7 +3600,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "f43d70ee506a141c7c1fb21bb5bbeb98fc523a3b6303c909f70717aed81f71a7",
+            "sha256": "f315e4a8c60419107a3cf8854b3582d08972fb8ee4a5579e775c26cd48d8616d",
             "type": "snapshot",
             "version": "1.19.3-rc1"
         },
@@ -3587,7 +3613,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "79ac2efd77249e4396b78f3ff729521b5293db1c4055e890cb80e029e9baf828",
+            "sha256": "d32a065a92cffa5dbf0eb0dcf2156582153f56c873336310fcb3dc211803161e",
             "type": "snapshot",
             "version": "1.19.3-pre3"
         },
@@ -3600,7 +3626,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "26dd977eb7248c1455ca0a2ce9168bfd770f0d5e5232ce7c404f213327cda5e9",
+            "sha256": "1247f421144c9f2953d7965222b5f6eac136fdfc0369c8c5c7f28cc5291e23cc",
             "type": "snapshot",
             "version": "1.19.3-pre2"
         },
@@ -3613,7 +3639,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "f7a59401116e8fba1aa5bd57c3458c0fb48423d9bdb5d10618d6734fe8e3b764",
+            "sha256": "03b30f53ba9aa4b3538fb3e0b703ddcd7f3458cb2c3adb3714b2f237d2489c74",
             "type": "snapshot",
             "version": "1.19.3-pre1"
         },
@@ -3626,7 +3652,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "ee99b97e7cb9087e82085b27eb536fb5aad7a716a90e43ce85f50a7cdf23ce0b",
+            "sha256": "94db5d0ecfc0efbbb4b6f12345604b31970ee5a2285489d832b44b05f032a96b",
             "type": "snapshot",
             "version": "22w46a"
         },
@@ -3639,7 +3665,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "51c5779f6d029fcdc6a8c3a30dd98baae34de21446928a6c5e05261bf6992e41",
+            "sha256": "a2d1ed0b8f92be0ab45cc4cbb50053ea906412896bb5017cff6b8ab97de17350",
             "type": "snapshot",
             "version": "22w45a"
         },
@@ -3652,7 +3678,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "f25bc2a3048ff23958b33af8a9f8b66428810fe84f08b0efb39df08b5a2c580e",
+            "sha256": "cc4272ea90b5afda57e932ac539e699c272c5957d2dee0f106b51384c3daf83c",
             "type": "snapshot",
             "version": "22w44a"
         },
@@ -3665,7 +3691,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "499b190d89fdcf211a2ddf3a172d5706288710caada10813fdf42fa763c46342",
+            "sha256": "6f313b2f31c45d558d3086bd2a11c3639f28f751bdf08712ceb66b91884aaf3e",
             "type": "snapshot",
             "version": "22w43a"
         },
@@ -3678,7 +3704,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "7af5bed298928e37c4c46e29e21a65eb085af6e08e5e7d4e6d41f1aa71814aea",
+            "sha256": "0e5fb819df1be393489ecf84f9a520f6169912ad3e00f5c7d237eba07fd126c0",
             "type": "snapshot",
             "version": "22w42a"
         },
